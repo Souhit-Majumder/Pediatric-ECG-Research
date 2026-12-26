@@ -1,0 +1,30 @@
+{
+  "ecg_id": "P02051_E01",
+  "interval_seconds": [
+    1.0,
+    1.1
+  ],
+  "sample_interval": "[500,550)",
+  "intervention": "Replace all 9 leads by straight lines between samples 499 and 550; then center each 5-second lead. Post-hoc after viewing case; not a physiological intervention.",
+  "displayed_original_min_mV": {
+    "V1": -16.078125,
+    "V5": -16.1875
+  },
+  "scores": [
+    {
+      "model": "original",
+      "threshold": 0.5,
+      "original": 0.7478660941123962,
+      "edited": 0.5947936177253723,
+      "difference": -0.15307247638702393
+    },
+    {
+      "model": "weight_3_57",
+      "threshold": 0.45,
+      "original": 0.31995537877082825,
+      "edited": 0.24434590339660645,
+      "difference": -0.0756094753742218
+    }
+  ],
+  "figure": "figures/posthoc_spike_replacement_P02051_E01.png"
+}

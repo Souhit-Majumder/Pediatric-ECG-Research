@@ -1,0 +1,151 @@
+{
+  "method": "Grad-CAM last post-ReLU activation (net[10]), positive Q21.0 logit",
+  "window": "first 2500 samples at 500 Hz; per-lead mean centered; nine shared leads",
+  "thresholds": [
+    0.5,
+    0.45
+  ],
+  "selection": "validation only; joint TP, joint FP stratified by original lead format, and original FP/experimental TN; nearest median original score per pool, tie ECG ID, no repeated patient",
+  "models": [
+    {
+      "name": "original",
+      "checkpoint": "Week-by-Week/Week-04/vsd_cnn.pt",
+      "sha256": "3c3c26eedd443efe06e26468f1ea61ea20fa97c438098e14b1cc93e9113cb02a",
+      "threshold": 0.5
+    },
+    {
+      "name": "weight_3_57",
+      "checkpoint": "Week-by-Week/Week-04/experiments/sqrt_ratio.pt",
+      "sha256": "60df59be04108a919c625d6720023dadfd895de0592ccabe98f0f9cf0f7b95f2",
+      "threshold": 0.45
+    }
+  ],
+  "cases": [
+    {
+      "category": "joint_tp",
+      "ecg_id": "P06130_E01",
+      "patient_id": "P06130",
+      "original_leads": 9,
+      "label": 1,
+      "selection_pool": 127,
+      "median_original_score": 0.9343565106391907,
+      "models": [
+        {
+          "score": 0.9343565106391907,
+          "raw_cam_max": 0.07217462360858917,
+          "peak_time_s": 2.2,
+          "top_10_percent_time_s": [
+            0.11,
+            2.18,
+            4.268
+          ],
+          "edge_max_fraction": 0.9771715998649597
+        },
+        {
+          "score": 0.4883536994457245,
+          "raw_cam_max": 0.016575369983911514,
+          "peak_time_s": 0.134,
+          "top_10_percent_time_s": [
+            0.124
+          ],
+          "edge_max_fraction": 1.0
+        }
+      ],
+      "figure": "figures/joint_tp_P06130_E01.png"
+    },
+    {
+      "category": "joint_fp_9",
+      "ecg_id": "P01026_E01",
+      "patient_id": "P01026",
+      "original_leads": 9,
+      "label": 0,
+      "selection_pool": 26,
+      "median_original_score": 0.8995034098625183,
+      "models": [
+        {
+          "score": 0.904793381690979,
+          "raw_cam_max": 0.06597304344177246,
+          "peak_time_s": 1.004,
+          "top_10_percent_time_s": [
+            0.962,
+            2.298
+          ],
+          "edge_max_fraction": 0.6753273606300354
+        },
+        {
+          "score": 0.5090110301971436,
+          "raw_cam_max": 0.02401985228061676,
+          "peak_time_s": 0.952,
+          "top_10_percent_time_s": [
+            0.94,
+            2.266
+          ],
+          "edge_max_fraction": 0.6252250671386719
+        }
+      ],
+      "figure": "figures/joint_fp_9_P01026_E01.png"
+    },
+    {
+      "category": "joint_fp_12",
+      "ecg_id": "P03969_E01",
+      "patient_id": "P03969",
+      "original_leads": 12,
+      "label": 0,
+      "selection_pool": 70,
+      "median_original_score": 0.8623536229133606,
+      "models": [
+        {
+          "score": 0.8627824783325195,
+          "raw_cam_max": 0.06194208562374115,
+          "peak_time_s": 2.906,
+          "top_10_percent_time_s": [
+            1.024,
+            2.848
+          ],
+          "edge_max_fraction": 0.5076742172241211
+        },
+        {
+          "score": 0.688349723815918,
+          "raw_cam_max": 0.03590981662273407,
+          "peak_time_s": 2.852,
+          "top_10_percent_time_s": [
+            1.052
+          ],
+          "edge_max_fraction": 0.19839517772197723
+        }
+      ],
+      "figure": "figures/joint_fp_12_P03969_E01.png"
+    },
+    {
+      "category": "original_fp_experiment_tn",
+      "ecg_id": "P01131_E01",
+      "patient_id": "P01131",
+      "original_leads": 12,
+      "label": 0,
+      "selection_pool": 381,
+      "median_original_score": 0.6540172100067139,
+      "models": [
+        {
+          "score": 0.6540172696113586,
+          "raw_cam_max": 0.05240196734666824,
+          "peak_time_s": 1.276,
+          "top_10_percent_time_s": [
+            1.238,
+            1.924
+          ],
+          "edge_max_fraction": 0.44829061627388
+        },
+        {
+          "score": 0.2262985110282898,
+          "raw_cam_max": 0.021607186645269394,
+          "peak_time_s": 1.874,
+          "top_10_percent_time_s": [
+            1.864
+          ],
+          "edge_max_fraction": 0.4950304925441742
+        }
+      ],
+      "figure": "figures/original_fp_experiment_tn_P01131_E01.png"
+    }
+  ]
+}

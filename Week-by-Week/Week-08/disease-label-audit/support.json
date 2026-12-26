@@ -1,0 +1,4476 @@
+{
+  "other_cardiovascular_code_inventory": [
+    {
+      "base_code": "I50.9",
+      "train": {
+        "patients": 404,
+        "records": 755,
+        "tokens": [
+          "I50.9"
+        ]
+      },
+      "validation": {
+        "patients": 88,
+        "records": 152,
+        "tokens": [
+          "I50.9"
+        ]
+      }
+    },
+    {
+      "base_code": "Q24.9",
+      "train": {
+        "patients": 170,
+        "records": 215,
+        "tokens": [
+          "Q24.9"
+        ]
+      },
+      "validation": {
+        "patients": 52,
+        "records": 61,
+        "tokens": [
+          "Q24.9"
+        ]
+      }
+    },
+    {
+      "base_code": "I07.1",
+      "train": {
+        "patients": 190,
+        "records": 282,
+        "tokens": [
+          "I07.1"
+        ]
+      },
+      "validation": {
+        "patients": 38,
+        "records": 63,
+        "tokens": [
+          "I07.1"
+        ]
+      }
+    },
+    {
+      "base_code": "I27.2",
+      "train": {
+        "patients": 170,
+        "records": 261,
+        "tokens": [
+          "I27.2"
+        ]
+      },
+      "validation": {
+        "patients": 37,
+        "records": 71,
+        "tokens": [
+          "I27.2"
+        ]
+      }
+    },
+    {
+      "base_code": "I49.9",
+      "train": {
+        "patients": 133,
+        "records": 289,
+        "tokens": [
+          "I49.9"
+        ]
+      },
+      "validation": {
+        "patients": 30,
+        "records": 82,
+        "tokens": [
+          "I49.9"
+        ]
+      }
+    },
+    {
+      "base_code": "I49.3",
+      "train": {
+        "patients": 119,
+        "records": 166,
+        "tokens": [
+          "I49.3"
+        ]
+      },
+      "validation": {
+        "patients": 28,
+        "records": 49,
+        "tokens": [
+          "I49.3"
+        ]
+      }
+    },
+    {
+      "base_code": "I27.0",
+      "train": {
+        "patients": 74,
+        "records": 109,
+        "tokens": [
+          "I27.0"
+        ]
+      },
+      "validation": {
+        "patients": 20,
+        "records": 33,
+        "tokens": [
+          "I27.0"
+        ]
+      }
+    },
+    {
+      "base_code": "I31.8",
+      "train": {
+        "patients": 67,
+        "records": 107,
+        "tokens": [
+          "I31.8"
+        ]
+      },
+      "validation": {
+        "patients": 20,
+        "records": 35,
+        "tokens": [
+          "I31.8"
+        ]
+      }
+    },
+    {
+      "base_code": "I34.0",
+      "train": {
+        "patients": 54,
+        "records": 86,
+        "tokens": [
+          "I34.0"
+        ]
+      },
+      "validation": {
+        "patients": 14,
+        "records": 22,
+        "tokens": [
+          "I34.0"
+        ]
+      }
+    },
+    {
+      "base_code": "I10",
+      "train": {
+        "patients": 60,
+        "records": 96,
+        "tokens": [
+          "I10"
+        ]
+      },
+      "validation": {
+        "patients": 12,
+        "records": 15,
+        "tokens": [
+          "I10"
+        ]
+      }
+    },
+    {
+      "base_code": "I47.1",
+      "train": {
+        "patients": 65,
+        "records": 141,
+        "tokens": [
+          "I47.1"
+        ]
+      },
+      "validation": {
+        "patients": 11,
+        "records": 22,
+        "tokens": [
+          "I47.1"
+        ]
+      }
+    },
+    {
+      "base_code": "I45.1",
+      "train": {
+        "patients": 17,
+        "records": 35,
+        "tokens": [
+          "I45.1"
+        ]
+      },
+      "validation": {
+        "patients": 10,
+        "records": 17,
+        "tokens": [
+          "I45.1"
+        ]
+      }
+    },
+    {
+      "base_code": "I45.6",
+      "train": {
+        "patients": 51,
+        "records": 63,
+        "tokens": [
+          "I45.6"
+        ]
+      },
+      "validation": {
+        "patients": 9,
+        "records": 13,
+        "tokens": [
+          "I45.6"
+        ]
+      }
+    },
+    {
+      "base_code": "I49.1",
+      "train": {
+        "patients": 45,
+        "records": 75,
+        "tokens": [
+          "I49.1"
+        ]
+      },
+      "validation": {
+        "patients": 9,
+        "records": 9,
+        "tokens": [
+          "I49.1"
+        ]
+      }
+    },
+    {
+      "base_code": "Q21.8",
+      "train": {
+        "patients": 50,
+        "records": 71,
+        "tokens": [
+          "Q21.8"
+        ]
+      },
+      "validation": {
+        "patients": 7,
+        "records": 11,
+        "tokens": [
+          "Q21.8"
+        ]
+      }
+    },
+    {
+      "base_code": "I61.9",
+      "train": {
+        "patients": 23,
+        "records": 40,
+        "tokens": [
+          "I61.9"
+        ]
+      },
+      "validation": {
+        "patients": 7,
+        "records": 14,
+        "tokens": [
+          "I61.9"
+        ]
+      }
+    },
+    {
+      "base_code": "I49.8",
+      "train": {
+        "patients": 40,
+        "records": 66,
+        "tokens": [
+          "I49.8"
+        ]
+      },
+      "validation": {
+        "patients": 6,
+        "records": 9,
+        "tokens": [
+          "I49.8"
+        ]
+      }
+    },
+    {
+      "base_code": "I46.9",
+      "train": {
+        "patients": 27,
+        "records": 56,
+        "tokens": [
+          "I46.9"
+        ]
+      },
+      "validation": {
+        "patients": 6,
+        "records": 10,
+        "tokens": [
+          "I46.9"
+        ]
+      }
+    },
+    {
+      "base_code": "I63.9",
+      "train": {
+        "patients": 25,
+        "records": 45,
+        "tokens": [
+          "I63.9"
+        ]
+      },
+      "validation": {
+        "patients": 6,
+        "records": 8,
+        "tokens": [
+          "I63.9"
+        ]
+      }
+    },
+    {
+      "base_code": "I62.1",
+      "train": {
+        "patients": 23,
+        "records": 26,
+        "tokens": [
+          "I62.1"
+        ]
+      },
+      "validation": {
+        "patients": 6,
+        "records": 8,
+        "tokens": [
+          "I62.1"
+        ]
+      }
+    },
+    {
+      "base_code": "I87.1",
+      "train": {
+        "patients": 35,
+        "records": 47,
+        "tokens": [
+          "I87.1"
+        ]
+      },
+      "validation": {
+        "patients": 5,
+        "records": 5,
+        "tokens": [
+          "I87.1"
+        ]
+      }
+    },
+    {
+      "base_code": "Q27.8",
+      "train": {
+        "patients": 5,
+        "records": 5,
+        "tokens": [
+          "Q27.8"
+        ]
+      },
+      "validation": {
+        "patients": 5,
+        "records": 6,
+        "tokens": [
+          "Q27.8"
+        ]
+      }
+    },
+    {
+      "base_code": "Q28.3",
+      "train": {
+        "patients": 21,
+        "records": 22,
+        "tokens": [
+          "Q28.3"
+        ]
+      },
+      "validation": {
+        "patients": 4,
+        "records": 9,
+        "tokens": [
+          "Q28.3"
+        ]
+      }
+    },
+    {
+      "base_code": "Q26.1",
+      "train": {
+        "patients": 19,
+        "records": 31,
+        "tokens": [
+          "Q26.1"
+        ]
+      },
+      "validation": {
+        "patients": 4,
+        "records": 5,
+        "tokens": [
+          "Q26.1"
+        ]
+      }
+    },
+    {
+      "base_code": "I47.2",
+      "train": {
+        "patients": 18,
+        "records": 45,
+        "tokens": [
+          "I47.2"
+        ]
+      },
+      "validation": {
+        "patients": 4,
+        "records": 12,
+        "tokens": [
+          "I47.2"
+        ]
+      }
+    },
+    {
+      "base_code": "I51.7",
+      "train": {
+        "patients": 17,
+        "records": 34,
+        "tokens": [
+          "I51.7"
+        ]
+      },
+      "validation": {
+        "patients": 4,
+        "records": 6,
+        "tokens": [
+          "I51.7"
+        ]
+      }
+    },
+    {
+      "base_code": "I08.1",
+      "train": {
+        "patients": 16,
+        "records": 25,
+        "tokens": [
+          "I08.1"
+        ]
+      },
+      "validation": {
+        "patients": 4,
+        "records": 6,
+        "tokens": [
+          "I08.1"
+        ]
+      }
+    },
+    {
+      "base_code": "Q22.8",
+      "train": {
+        "patients": 16,
+        "records": 21,
+        "tokens": [
+          "Q22.8"
+        ]
+      },
+      "validation": {
+        "patients": 4,
+        "records": 4,
+        "tokens": [
+          "Q22.8"
+        ]
+      }
+    },
+    {
+      "base_code": "I42.4",
+      "train": {
+        "patients": 14,
+        "records": 20,
+        "tokens": [
+          "I42.4"
+        ]
+      },
+      "validation": {
+        "patients": 4,
+        "records": 5,
+        "tokens": [
+          "I42.4"
+        ]
+      }
+    },
+    {
+      "base_code": "I49.4",
+      "train": {
+        "patients": 12,
+        "records": 15,
+        "tokens": [
+          "I49.4"
+        ]
+      },
+      "validation": {
+        "patients": 4,
+        "records": 5,
+        "tokens": [
+          "I49.4"
+        ]
+      }
+    },
+    {
+      "base_code": "I86.1",
+      "train": {
+        "patients": 25,
+        "records": 27,
+        "tokens": [
+          "I86.1"
+        ]
+      },
+      "validation": {
+        "patients": 3,
+        "records": 3,
+        "tokens": [
+          "I86.1"
+        ]
+      }
+    },
+    {
+      "base_code": "I62.9",
+      "train": {
+        "patients": 20,
+        "records": 30,
+        "tokens": [
+          "I62.9"
+        ]
+      },
+      "validation": {
+        "patients": 3,
+        "records": 4,
+        "tokens": [
+          "I62.9"
+        ]
+      }
+    },
+    {
+      "base_code": "Q26.8",
+      "train": {
+        "patients": 14,
+        "records": 21,
+        "tokens": [
+          "Q26.8"
+        ]
+      },
+      "validation": {
+        "patients": 3,
+        "records": 4,
+        "tokens": [
+          "Q26.8"
+        ]
+      }
+    },
+    {
+      "base_code": "I70.1",
+      "train": {
+        "patients": 5,
+        "records": 6,
+        "tokens": [
+          "I70.1"
+        ]
+      },
+      "validation": {
+        "patients": 3,
+        "records": 5,
+        "tokens": [
+          "I70.1"
+        ]
+      }
+    },
+    {
+      "base_code": "I36.8",
+      "train": {
+        "patients": 4,
+        "records": 4,
+        "tokens": [
+          "I36.8"
+        ]
+      },
+      "validation": {
+        "patients": 3,
+        "records": 7,
+        "tokens": [
+          "I36.8"
+        ]
+      }
+    },
+    {
+      "base_code": "I38",
+      "train": {
+        "patients": 4,
+        "records": 6,
+        "tokens": [
+          "I38"
+        ]
+      },
+      "validation": {
+        "patients": 3,
+        "records": 8,
+        "tokens": [
+          "I38"
+        ]
+      }
+    },
+    {
+      "base_code": "I44.3",
+      "train": {
+        "patients": 23,
+        "records": 106,
+        "tokens": [
+          "I44.3"
+        ]
+      },
+      "validation": {
+        "patients": 2,
+        "records": 5,
+        "tokens": [
+          "I44.3"
+        ]
+      }
+    },
+    {
+      "base_code": "I62.0",
+      "train": {
+        "patients": 23,
+        "records": 24,
+        "tokens": [
+          "I62.0"
+        ]
+      },
+      "validation": {
+        "patients": 2,
+        "records": 3,
+        "tokens": [
+          "I62.0"
+        ]
+      }
+    },
+    {
+      "base_code": "I35.1",
+      "train": {
+        "patients": 20,
+        "records": 25,
+        "tokens": [
+          "I35.1"
+        ]
+      },
+      "validation": {
+        "patients": 2,
+        "records": 4,
+        "tokens": [
+          "I35.1"
+        ]
+      }
+    },
+    {
+      "base_code": "I51.9",
+      "train": {
+        "patients": 18,
+        "records": 25,
+        "tokens": [
+          "I51.9"
+        ]
+      },
+      "validation": {
+        "patients": 2,
+        "records": 2,
+        "tokens": [
+          "I51.9"
+        ]
+      }
+    },
+    {
+      "base_code": "I15.1",
+      "train": {
+        "patients": 15,
+        "records": 19,
+        "tokens": [
+          "I15.1"
+        ]
+      },
+      "validation": {
+        "patients": 2,
+        "records": 5,
+        "tokens": [
+          "I15.1"
+        ]
+      }
+    },
+    {
+      "base_code": "I25.4",
+      "train": {
+        "patients": 14,
+        "records": 19,
+        "tokens": [
+          "I25.4"
+        ]
+      },
+      "validation": {
+        "patients": 2,
+        "records": 3,
+        "tokens": [
+          "I25.4"
+        ]
+      }
+    },
+    {
+      "base_code": "Q25.4",
+      "train": {
+        "patients": 14,
+        "records": 17,
+        "tokens": [
+          "Q25.4"
+        ]
+      },
+      "validation": {
+        "patients": 2,
+        "records": 2,
+        "tokens": [
+          "Q25.4"
+        ]
+      }
+    },
+    {
+      "base_code": "I34.1",
+      "train": {
+        "patients": 11,
+        "records": 21,
+        "tokens": [
+          "I34.1"
+        ]
+      },
+      "validation": {
+        "patients": 2,
+        "records": 2,
+        "tokens": [
+          "I34.1"
+        ]
+      }
+    },
+    {
+      "base_code": "I35.0",
+      "train": {
+        "patients": 11,
+        "records": 30,
+        "tokens": [
+          "I35.0"
+        ]
+      },
+      "validation": {
+        "patients": 2,
+        "records": 2,
+        "tokens": [
+          "I35.0"
+        ]
+      }
+    },
+    {
+      "base_code": "I61.5",
+      "train": {
+        "patients": 8,
+        "records": 9,
+        "tokens": [
+          "I61.5"
+        ]
+      },
+      "validation": {
+        "patients": 2,
+        "records": 4,
+        "tokens": [
+          "I61.5"
+        ]
+      }
+    },
+    {
+      "base_code": "I88.9",
+      "train": {
+        "patients": 8,
+        "records": 8,
+        "tokens": [
+          "I88.9"
+        ]
+      },
+      "validation": {
+        "patients": 2,
+        "records": 4,
+        "tokens": [
+          "I88.9"
+        ]
+      }
+    },
+    {
+      "base_code": "I61.1",
+      "train": {
+        "patients": 7,
+        "records": 12,
+        "tokens": [
+          "I61.1"
+        ]
+      },
+      "validation": {
+        "patients": 2,
+        "records": 3,
+        "tokens": [
+          "I61.1"
+        ]
+      }
+    },
+    {
+      "base_code": "I77.6",
+      "train": {
+        "patients": 7,
+        "records": 12,
+        "tokens": [
+          "I77.6"
+        ]
+      },
+      "validation": {
+        "patients": 2,
+        "records": 2,
+        "tokens": [
+          "I77.6"
+        ]
+      }
+    },
+    {
+      "base_code": "I15.9",
+      "train": {
+        "patients": 6,
+        "records": 8,
+        "tokens": [
+          "I15.9"
+        ]
+      },
+      "validation": {
+        "patients": 2,
+        "records": 2,
+        "tokens": [
+          "I15.9"
+        ]
+      }
+    },
+    {
+      "base_code": "I37.1",
+      "train": {
+        "patients": 6,
+        "records": 6,
+        "tokens": [
+          "I37.1"
+        ]
+      },
+      "validation": {
+        "patients": 2,
+        "records": 2,
+        "tokens": [
+          "I37.1"
+        ]
+      }
+    },
+    {
+      "base_code": "I44.4",
+      "train": {
+        "patients": 6,
+        "records": 8,
+        "tokens": [
+          "I44.4"
+        ]
+      },
+      "validation": {
+        "patients": 2,
+        "records": 4,
+        "tokens": [
+          "I44.4"
+        ]
+      }
+    },
+    {
+      "base_code": "I48",
+      "train": {
+        "patients": 6,
+        "records": 18,
+        "tokens": [
+          "I48"
+        ]
+      },
+      "validation": {
+        "patients": 2,
+        "records": 5,
+        "tokens": [
+          "I48"
+        ]
+      }
+    },
+    {
+      "base_code": "I67.1",
+      "train": {
+        "patients": 6,
+        "records": 6,
+        "tokens": [
+          "I67.1"
+        ]
+      },
+      "validation": {
+        "patients": 2,
+        "records": 3,
+        "tokens": [
+          "I67.1"
+        ]
+      }
+    },
+    {
+      "base_code": "Q23.0",
+      "train": {
+        "patients": 6,
+        "records": 7,
+        "tokens": [
+          "Q23.0"
+        ]
+      },
+      "validation": {
+        "patients": 2,
+        "records": 4,
+        "tokens": [
+          "Q23.0"
+        ]
+      }
+    },
+    {
+      "base_code": "I45.9",
+      "train": {
+        "patients": 4,
+        "records": 17,
+        "tokens": [
+          "I45.9"
+        ]
+      },
+      "validation": {
+        "patients": 2,
+        "records": 18,
+        "tokens": [
+          "I45.9"
+        ]
+      }
+    },
+    {
+      "base_code": "Q25.3",
+      "train": {
+        "patients": 4,
+        "records": 7,
+        "tokens": [
+          "Q25.3"
+        ]
+      },
+      "validation": {
+        "patients": 2,
+        "records": 3,
+        "tokens": [
+          "Q25.3"
+        ]
+      }
+    },
+    {
+      "base_code": "I44.1",
+      "train": {
+        "patients": 2,
+        "records": 4,
+        "tokens": [
+          "I44.1"
+        ]
+      },
+      "validation": {
+        "patients": 2,
+        "records": 3,
+        "tokens": [
+          "I44.1"
+        ]
+      }
+    },
+    {
+      "base_code": "I71.2",
+      "train": {
+        "patients": 2,
+        "records": 2,
+        "tokens": [
+          "I71.2"
+        ]
+      },
+      "validation": {
+        "patients": 2,
+        "records": 3,
+        "tokens": [
+          "I71.2"
+        ]
+      }
+    },
+    {
+      "base_code": "I88.0",
+      "train": {
+        "patients": 2,
+        "records": 2,
+        "tokens": [
+          "I88.0"
+        ]
+      },
+      "validation": {
+        "patients": 2,
+        "records": 3,
+        "tokens": [
+          "I88.0"
+        ]
+      }
+    },
+    {
+      "base_code": "I27.8",
+      "train": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      },
+      "validation": {
+        "patients": 2,
+        "records": 2,
+        "tokens": [
+          "I27.8"
+        ]
+      }
+    },
+    {
+      "base_code": "I60.9",
+      "train": {
+        "patients": 12,
+        "records": 14,
+        "tokens": [
+          "I60.9"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 2,
+        "tokens": [
+          "I60.9"
+        ]
+      }
+    },
+    {
+      "base_code": "I67.5",
+      "train": {
+        "patients": 9,
+        "records": 10,
+        "tokens": [
+          "I67.5"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I67.5"
+        ]
+      }
+    },
+    {
+      "base_code": "I25.8",
+      "train": {
+        "patients": 8,
+        "records": 11,
+        "tokens": [
+          "I25.8"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I25.8"
+        ]
+      }
+    },
+    {
+      "base_code": "Q26.2",
+      "train": {
+        "patients": 6,
+        "records": 8,
+        "tokens": [
+          "Q26.2"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "Q26.2"
+        ]
+      }
+    },
+    {
+      "base_code": "Q28.2",
+      "train": {
+        "patients": 6,
+        "records": 10,
+        "tokens": [
+          "Q28.2"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "Q28.2"
+        ]
+      }
+    },
+    {
+      "base_code": "I28.8",
+      "train": {
+        "patients": 5,
+        "records": 11,
+        "tokens": [
+          "I28.8"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I28.8"
+        ]
+      }
+    },
+    {
+      "base_code": "I45.8",
+      "train": {
+        "patients": 5,
+        "records": 8,
+        "tokens": [
+          "I45.8"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 10,
+        "tokens": [
+          "I45.8"
+        ]
+      }
+    },
+    {
+      "base_code": "Q23.1",
+      "train": {
+        "patients": 5,
+        "records": 6,
+        "tokens": [
+          "Q23.1"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 3,
+        "tokens": [
+          "Q23.1"
+        ]
+      }
+    },
+    {
+      "base_code": "Q26.3",
+      "train": {
+        "patients": 5,
+        "records": 5,
+        "tokens": [
+          "Q26.3"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 3,
+        "tokens": [
+          "Q26.3"
+        ]
+      }
+    },
+    {
+      "base_code": "I33.0",
+      "train": {
+        "patients": 4,
+        "records": 4,
+        "tokens": [
+          "I33.0"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I33.0"
+        ]
+      }
+    },
+    {
+      "base_code": "I50.0",
+      "train": {
+        "patients": 4,
+        "records": 5,
+        "tokens": [
+          "I50.0"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 2,
+        "tokens": [
+          "I50.0"
+        ]
+      }
+    },
+    {
+      "base_code": "I80.3",
+      "train": {
+        "patients": 4,
+        "records": 8,
+        "tokens": [
+          "I80.3"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I80.3"
+        ]
+      }
+    },
+    {
+      "base_code": "I89.0",
+      "train": {
+        "patients": 4,
+        "records": 4,
+        "tokens": [
+          "I89.0"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I89.0"
+        ]
+      }
+    },
+    {
+      "base_code": "I97.8",
+      "train": {
+        "patients": 4,
+        "records": 4,
+        "tokens": [
+          "I97.8"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 2,
+        "tokens": [
+          "I97.8"
+        ]
+      }
+    },
+    {
+      "base_code": "Q24.5",
+      "train": {
+        "patients": 4,
+        "records": 11,
+        "tokens": [
+          "Q24.5"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 3,
+        "tokens": [
+          "Q24.5"
+        ]
+      }
+    },
+    {
+      "base_code": "I31.1",
+      "train": {
+        "patients": 3,
+        "records": 3,
+        "tokens": [
+          "I31.1"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I31.1"
+        ]
+      }
+    },
+    {
+      "base_code": "I31.3",
+      "train": {
+        "patients": 3,
+        "records": 3,
+        "tokens": [
+          "I31.3"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I31.3"
+        ]
+      }
+    },
+    {
+      "base_code": "I44.0",
+      "train": {
+        "patients": 3,
+        "records": 5,
+        "tokens": [
+          "I44.0"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 2,
+        "tokens": [
+          "I44.0"
+        ]
+      }
+    },
+    {
+      "base_code": "I87.8",
+      "train": {
+        "patients": 3,
+        "records": 3,
+        "tokens": [
+          "I87.8"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I87.8"
+        ]
+      }
+    },
+    {
+      "base_code": "I08.0",
+      "train": {
+        "patients": 2,
+        "records": 2,
+        "tokens": [
+          "I08.0"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 2,
+        "tokens": [
+          "I08.0"
+        ]
+      }
+    },
+    {
+      "base_code": "I34.8",
+      "train": {
+        "patients": 2,
+        "records": 2,
+        "tokens": [
+          "I34.8"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I34.8"
+        ]
+      }
+    },
+    {
+      "base_code": "I45.4",
+      "train": {
+        "patients": 2,
+        "records": 4,
+        "tokens": [
+          "I45.4"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I45.4"
+        ]
+      }
+    },
+    {
+      "base_code": "I45.5",
+      "train": {
+        "patients": 2,
+        "records": 3,
+        "tokens": [
+          "I45.5"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 2,
+        "tokens": [
+          "I45.5"
+        ]
+      }
+    },
+    {
+      "base_code": "I50.1",
+      "train": {
+        "patients": 2,
+        "records": 3,
+        "tokens": [
+          "I50.1"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I50.1"
+        ]
+      }
+    },
+    {
+      "base_code": "I77.2",
+      "train": {
+        "patients": 2,
+        "records": 3,
+        "tokens": [
+          "I77.2"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I77.2"
+        ]
+      }
+    },
+    {
+      "base_code": "I78.8",
+      "train": {
+        "patients": 2,
+        "records": 4,
+        "tokens": [
+          "I78.8"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I78.8"
+        ]
+      }
+    },
+    {
+      "base_code": "I84.2",
+      "train": {
+        "patients": 2,
+        "records": 2,
+        "tokens": [
+          "I84.2"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I84.2"
+        ]
+      }
+    },
+    {
+      "base_code": "Q26.4",
+      "train": {
+        "patients": 2,
+        "records": 4,
+        "tokens": [
+          "Q26.4"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 2,
+        "tokens": [
+          "Q26.4"
+        ]
+      }
+    },
+    {
+      "base_code": "I05.0",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I05.0"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I05.0"
+        ]
+      }
+    },
+    {
+      "base_code": "I26.9",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I26.9"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I26.9"
+        ]
+      }
+    },
+    {
+      "base_code": "I44.5",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I44.5"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I44.5"
+        ]
+      }
+    },
+    {
+      "base_code": "I51.3",
+      "train": {
+        "patients": 1,
+        "records": 3,
+        "tokens": [
+          "I51.3"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I51.3"
+        ]
+      }
+    },
+    {
+      "base_code": "I51.5",
+      "train": {
+        "patients": 1,
+        "records": 5,
+        "tokens": [
+          "I51.5"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I51.5"
+        ]
+      }
+    },
+    {
+      "base_code": "I61.3",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I61.3"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I61.3"
+        ]
+      }
+    },
+    {
+      "base_code": "I67.9",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I67.9"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I67.9"
+        ]
+      }
+    },
+    {
+      "base_code": "I82.9",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I82.9"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I82.9"
+        ]
+      }
+    },
+    {
+      "base_code": "Q22.0",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "Q22.0"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "Q22.0"
+        ]
+      }
+    },
+    {
+      "base_code": "Q24.4",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "Q24.4"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 3,
+        "tokens": [
+          "Q24.4"
+        ]
+      }
+    },
+    {
+      "base_code": "Q24.6",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "Q24.6"
+        ]
+      },
+      "validation": {
+        "patients": 1,
+        "records": 4,
+        "tokens": [
+          "Q24.6"
+        ]
+      }
+    },
+    {
+      "base_code": "I05.9",
+      "train": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      },
+      "validation": {
+        "patients": 1,
+        "records": 2,
+        "tokens": [
+          "I05.9"
+        ]
+      }
+    },
+    {
+      "base_code": "I35.9",
+      "train": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I35.9"
+        ]
+      }
+    },
+    {
+      "base_code": "I61.8",
+      "train": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      },
+      "validation": {
+        "patients": 1,
+        "records": 2,
+        "tokens": [
+          "I61.8"
+        ]
+      }
+    },
+    {
+      "base_code": "I70.0",
+      "train": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      },
+      "validation": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I70.0"
+        ]
+      }
+    },
+    {
+      "base_code": "I72.4",
+      "train": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      },
+      "validation": {
+        "patients": 1,
+        "records": 2,
+        "tokens": [
+          "I72.4"
+        ]
+      }
+    },
+    {
+      "base_code": "I89.8",
+      "train": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      },
+      "validation": {
+        "patients": 1,
+        "records": 2,
+        "tokens": [
+          "I89.8"
+        ]
+      }
+    },
+    {
+      "base_code": "I44.2",
+      "train": {
+        "patients": 14,
+        "records": 55,
+        "tokens": [
+          "I44.2"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "Q25.1",
+      "train": {
+        "patients": 8,
+        "records": 10,
+        "tokens": [
+          "Q25.1"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "Q24.0",
+      "train": {
+        "patients": 7,
+        "records": 9,
+        "tokens": [
+          "Q24.0"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I69.1",
+      "train": {
+        "patients": 6,
+        "records": 7,
+        "tokens": [
+          "I69.1"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "Q23.3",
+      "train": {
+        "patients": 6,
+        "records": 8,
+        "tokens": [
+          "Q23.3"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I42.8",
+      "train": {
+        "patients": 5,
+        "records": 8,
+        "tokens": [
+          "I42.8"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I46.0",
+      "train": {
+        "patients": 5,
+        "records": 9,
+        "tokens": [
+          "I46.0"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "Q20.1",
+      "train": {
+        "patients": 5,
+        "records": 5,
+        "tokens": [
+          "Q20.1"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I37.2",
+      "train": {
+        "patients": 4,
+        "records": 4,
+        "tokens": [
+          "I37.2"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I49.5",
+      "train": {
+        "patients": 4,
+        "records": 11,
+        "tokens": [
+          "I49.5"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I67.4",
+      "train": {
+        "patients": 4,
+        "records": 5,
+        "tokens": [
+          "I67.4"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I77.1",
+      "train": {
+        "patients": 4,
+        "records": 7,
+        "tokens": [
+          "I77.1"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "Q20.3",
+      "train": {
+        "patients": 4,
+        "records": 5,
+        "tokens": [
+          "Q20.3"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "Q20.8",
+      "train": {
+        "patients": 4,
+        "records": 7,
+        "tokens": [
+          "Q20.8"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "Q24.2",
+      "train": {
+        "patients": 4,
+        "records": 4,
+        "tokens": [
+          "Q24.2"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I07.9",
+      "train": {
+        "patients": 3,
+        "records": 3,
+        "tokens": [
+          "I07.9"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I11.9",
+      "train": {
+        "patients": 3,
+        "records": 4,
+        "tokens": [
+          "I11.9"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I69.8",
+      "train": {
+        "patients": 3,
+        "records": 4,
+        "tokens": [
+          "I69.8"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I85.9",
+      "train": {
+        "patients": 3,
+        "records": 3,
+        "tokens": [
+          "I85.9"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I86.8",
+      "train": {
+        "patients": 3,
+        "records": 3,
+        "tokens": [
+          "I86.8"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "Q20.4",
+      "train": {
+        "patients": 3,
+        "records": 4,
+        "tokens": [
+          "Q20.4"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "Q25.5",
+      "train": {
+        "patients": 3,
+        "records": 3,
+        "tokens": [
+          "Q25.5"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I07.8",
+      "train": {
+        "patients": 2,
+        "records": 3,
+        "tokens": [
+          "I07.8"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I08.2",
+      "train": {
+        "patients": 2,
+        "records": 2,
+        "tokens": [
+          "I08.2"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I08.3",
+      "train": {
+        "patients": 2,
+        "records": 2,
+        "tokens": [
+          "I08.3"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I20.8",
+      "train": {
+        "patients": 2,
+        "records": 2,
+        "tokens": [
+          "I20.8"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I24.0",
+      "train": {
+        "patients": 2,
+        "records": 3,
+        "tokens": [
+          "I24.0"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I35.2",
+      "train": {
+        "patients": 2,
+        "records": 3,
+        "tokens": [
+          "I35.2"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I42.1",
+      "train": {
+        "patients": 2,
+        "records": 2,
+        "tokens": [
+          "I42.1"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I42.5",
+      "train": {
+        "patients": 2,
+        "records": 5,
+        "tokens": [
+          "I42.5"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I44.6",
+      "train": {
+        "patients": 2,
+        "records": 9,
+        "tokens": [
+          "I44.6"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I47.9",
+      "train": {
+        "patients": 2,
+        "records": 4,
+        "tokens": [
+          "I47.9"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I51.8",
+      "train": {
+        "patients": 2,
+        "records": 3,
+        "tokens": [
+          "I51.8"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I61.0",
+      "train": {
+        "patients": 2,
+        "records": 2,
+        "tokens": [
+          "I61.0"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I67.6",
+      "train": {
+        "patients": 2,
+        "records": 3,
+        "tokens": [
+          "I67.6"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I69.2",
+      "train": {
+        "patients": 2,
+        "records": 2,
+        "tokens": [
+          "I69.2"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I70.9",
+      "train": {
+        "patients": 2,
+        "records": 2,
+        "tokens": [
+          "I70.9"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I80.2",
+      "train": {
+        "patients": 2,
+        "records": 12,
+        "tokens": [
+          "I80.2"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I80.9",
+      "train": {
+        "patients": 2,
+        "records": 4,
+        "tokens": [
+          "I80.9"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I86.4",
+      "train": {
+        "patients": 2,
+        "records": 2,
+        "tokens": [
+          "I86.4"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "Q20.0",
+      "train": {
+        "patients": 2,
+        "records": 2,
+        "tokens": [
+          "Q20.0"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "Q23.9",
+      "train": {
+        "patients": 2,
+        "records": 3,
+        "tokens": [
+          "Q23.9"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "Q28.9",
+      "train": {
+        "patients": 2,
+        "records": 2,
+        "tokens": [
+          "Q28.9"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I05.2",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I05.2"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I07.2",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I07.2"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I12.9",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I12.9"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I15.8",
+      "train": {
+        "patients": 1,
+        "records": 2,
+        "tokens": [
+          "I15.8"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I21.9",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I21.9"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I24.9",
+      "train": {
+        "patients": 1,
+        "records": 6,
+        "tokens": [
+          "I24.9"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I27.9",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I27.9"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I30.1",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I30.1"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I30.9",
+      "train": {
+        "patients": 1,
+        "records": 2,
+        "tokens": [
+          "I30.9"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I31.9",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I31.9"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I35.8",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I35.8"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I40.8",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I40.8"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I42.7",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I42.7"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I44.7",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I44.7"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I49.0",
+      "train": {
+        "patients": 1,
+        "records": 7,
+        "tokens": [
+          "I49.0"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I61.4",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I61.4"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I63.8",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I63.8"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I65.2",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I65.2"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I65.8",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I65.8"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I66.0",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I66.0"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I66.9",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I66.9"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I69.0",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I69.0"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I71.4",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I71.4"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I72.0",
+      "train": {
+        "patients": 1,
+        "records": 2,
+        "tokens": [
+          "I72.0"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I73.8",
+      "train": {
+        "patients": 1,
+        "records": 2,
+        "tokens": [
+          "I73.8"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I74.3",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I74.3"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I74.8",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I74.8"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I77.0",
+      "train": {
+        "patients": 1,
+        "records": 2,
+        "tokens": [
+          "I77.0"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I80.1",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I80.1"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I82.2",
+      "train": {
+        "patients": 1,
+        "records": 2,
+        "tokens": [
+          "I82.2"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I82.3",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I82.3"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I82.8",
+      "train": {
+        "patients": 1,
+        "records": 3,
+        "tokens": [
+          "I82.8"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I84.1",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I84.1"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I89.1",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I89.1"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I95.1",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I95.1"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "I97.1",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "I97.1"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "Q20.5",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "Q20.5"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "Q21.4",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "Q21.4"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "Q23.2",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "Q23.2"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "Q23.4",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "Q23.4"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "Q23.8",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "Q23.8"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "Q24.1",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "Q24.1"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    },
+    {
+      "base_code": "Q25.7",
+      "train": {
+        "patients": 1,
+        "records": 1,
+        "tokens": [
+          "Q25.7"
+        ]
+      },
+      "validation": {
+        "patients": 0,
+        "records": 0,
+        "tokens": []
+      }
+    }
+  ],
+  "inventory_rule": "regex-normalized I00-I99 and Q20-Q28 deposited codes outside the 16 selected base codes; discovery only, clinical meaning and mapping require review",
+  "split": "Week 4 seed 42 sorted patient IDs; train and validation only",
+  "train_records": 9943,
+  "train_patients": 8150,
+  "validation_records": 2169,
+  "validation_patients": 1746,
+  "reserved_label_counts_used": false,
+  "mapping_source": "new work/Week7/experimental/multilabel_base16/target_mapping.json",
+  "note": "Exact selected source strings, mapped to 16 base-code groups. No presumed disease absence. Age and lead patient counts can overlap.",
+  "unmapped_unprefixed_forms": {
+    "I40.0": {
+      "train": {
+        "records": 0,
+        "patients": 0,
+        "ages": {
+          "<365d": {
+            "records": 0,
+            "patients": 0
+          },
+          "365-1824d": {
+            "records": 0,
+            "patients": 0
+          },
+          ">=1825d": {
+            "records": 0,
+            "patients": 0
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 0,
+            "patients": 0
+          },
+          "12": {
+            "records": 0,
+            "patients": 0
+          }
+        },
+        "exact_token_counts": {
+          "I40.0": {
+            "records": 0,
+            "patients": 0
+          }
+        },
+        "patients_also_q210": 0,
+        "records_also_q210": 0
+      },
+      "validation": {
+        "records": 0,
+        "patients": 0,
+        "ages": {
+          "<365d": {
+            "records": 0,
+            "patients": 0
+          },
+          "365-1824d": {
+            "records": 0,
+            "patients": 0
+          },
+          ">=1825d": {
+            "records": 0,
+            "patients": 0
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 0,
+            "patients": 0
+          },
+          "12": {
+            "records": 0,
+            "patients": 0
+          }
+        },
+        "exact_token_counts": {
+          "I40.0": {
+            "records": 0,
+            "patients": 0
+          }
+        },
+        "patients_also_q210": 0,
+        "records_also_q210": 0
+      }
+    }
+  },
+  "diseases": [
+    {
+      "base_code": "I40.0",
+      "mapped_exact_tokens": [
+        "(F) I40.0",
+        "(V) I40.0"
+      ],
+      "train": {
+        "records": 296,
+        "patients": 116,
+        "ages": {
+          "<365d": {
+            "records": 10,
+            "patients": 4
+          },
+          "365-1824d": {
+            "records": 79,
+            "patients": 27
+          },
+          ">=1825d": {
+            "records": 207,
+            "patients": 85
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 22,
+            "patients": 10
+          },
+          "12": {
+            "records": 274,
+            "patients": 110
+          }
+        },
+        "exact_token_counts": {
+          "(F) I40.0": {
+            "records": 63,
+            "patients": 9
+          },
+          "(V) I40.0": {
+            "records": 233,
+            "patients": 107
+          }
+        },
+        "patients_also_q210": 1,
+        "records_also_q210": 5,
+        "patients_with_q210_any_record": 1
+      },
+      "validation": {
+        "records": 57,
+        "patients": 27,
+        "ages": {
+          "<365d": {
+            "records": 0,
+            "patients": 0
+          },
+          "365-1824d": {
+            "records": 8,
+            "patients": 7
+          },
+          ">=1825d": {
+            "records": 49,
+            "patients": 20
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 0,
+            "patients": 0
+          },
+          "12": {
+            "records": 57,
+            "patients": 27
+          }
+        },
+        "exact_token_counts": {
+          "(F) I40.0": {
+            "records": 17,
+            "patients": 2
+          },
+          "(V) I40.0": {
+            "records": 40,
+            "patients": 25
+          }
+        },
+        "patients_also_q210": 0,
+        "records_also_q210": 0,
+        "patients_with_q210_any_record": 0
+      }
+    },
+    {
+      "base_code": "I40.9",
+      "mapped_exact_tokens": [
+        "I40.9"
+      ],
+      "train": {
+        "records": 39,
+        "patients": 17,
+        "ages": {
+          "<365d": {
+            "records": 4,
+            "patients": 3
+          },
+          "365-1824d": {
+            "records": 4,
+            "patients": 2
+          },
+          ">=1825d": {
+            "records": 31,
+            "patients": 12
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 1,
+            "patients": 1
+          },
+          "12": {
+            "records": 38,
+            "patients": 16
+          }
+        },
+        "exact_token_counts": {
+          "I40.9": {
+            "records": 39,
+            "patients": 17
+          }
+        },
+        "patients_also_q210": 0,
+        "records_also_q210": 0,
+        "patients_with_q210_any_record": 0
+      },
+      "validation": {
+        "records": 21,
+        "patients": 6,
+        "ages": {
+          "<365d": {
+            "records": 0,
+            "patients": 0
+          },
+          "365-1824d": {
+            "records": 8,
+            "patients": 1
+          },
+          ">=1825d": {
+            "records": 13,
+            "patients": 5
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 0,
+            "patients": 0
+          },
+          "12": {
+            "records": 21,
+            "patients": 6
+          }
+        },
+        "exact_token_counts": {
+          "I40.9": {
+            "records": 21,
+            "patients": 6
+          }
+        },
+        "patients_also_q210": 0,
+        "records_also_q210": 0,
+        "patients_with_q210_any_record": 0
+      }
+    },
+    {
+      "base_code": "I51.4",
+      "mapped_exact_tokens": [
+        "I51.4"
+      ],
+      "train": {
+        "records": 106,
+        "patients": 82,
+        "ages": {
+          "<365d": {
+            "records": 6,
+            "patients": 5
+          },
+          "365-1824d": {
+            "records": 21,
+            "patients": 16
+          },
+          ">=1825d": {
+            "records": 79,
+            "patients": 61
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 5,
+            "patients": 4
+          },
+          "12": {
+            "records": 101,
+            "patients": 79
+          }
+        },
+        "exact_token_counts": {
+          "I51.4": {
+            "records": 106,
+            "patients": 82
+          }
+        },
+        "patients_also_q210": 1,
+        "records_also_q210": 1,
+        "patients_with_q210_any_record": 1
+      },
+      "validation": {
+        "records": 35,
+        "patients": 22,
+        "ages": {
+          "<365d": {
+            "records": 4,
+            "patients": 2
+          },
+          "365-1824d": {
+            "records": 9,
+            "patients": 6
+          },
+          ">=1825d": {
+            "records": 22,
+            "patients": 14
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 4,
+            "patients": 3
+          },
+          "12": {
+            "records": 31,
+            "patients": 21
+          }
+        },
+        "exact_token_counts": {
+          "I51.4": {
+            "records": 35,
+            "patients": 22
+          }
+        },
+        "patients_also_q210": 1,
+        "records_also_q210": 1,
+        "patients_with_q210_any_record": 1
+      }
+    },
+    {
+      "base_code": "I42.0",
+      "mapped_exact_tokens": [
+        "I42.0"
+      ],
+      "train": {
+        "records": 44,
+        "patients": 26,
+        "ages": {
+          "<365d": {
+            "records": 0,
+            "patients": 0
+          },
+          "365-1824d": {
+            "records": 5,
+            "patients": 2
+          },
+          ">=1825d": {
+            "records": 39,
+            "patients": 24
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 3,
+            "patients": 1
+          },
+          "12": {
+            "records": 41,
+            "patients": 25
+          }
+        },
+        "exact_token_counts": {
+          "I42.0": {
+            "records": 44,
+            "patients": 26
+          }
+        },
+        "patients_also_q210": 0,
+        "records_also_q210": 0,
+        "patients_with_q210_any_record": 0
+      },
+      "validation": {
+        "records": 12,
+        "patients": 8,
+        "ages": {
+          "<365d": {
+            "records": 2,
+            "patients": 1
+          },
+          "365-1824d": {
+            "records": 1,
+            "patients": 1
+          },
+          ">=1825d": {
+            "records": 9,
+            "patients": 6
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 2,
+            "patients": 1
+          },
+          "12": {
+            "records": 10,
+            "patients": 7
+          }
+        },
+        "exact_token_counts": {
+          "I42.0": {
+            "records": 12,
+            "patients": 8
+          }
+        },
+        "patients_also_q210": 0,
+        "records_also_q210": 0,
+        "patients_with_q210_any_record": 0
+      }
+    },
+    {
+      "base_code": "I42.2",
+      "mapped_exact_tokens": [
+        "I42.2"
+      ],
+      "train": {
+        "records": 18,
+        "patients": 13,
+        "ages": {
+          "<365d": {
+            "records": 5,
+            "patients": 4
+          },
+          "365-1824d": {
+            "records": 3,
+            "patients": 2
+          },
+          ">=1825d": {
+            "records": 10,
+            "patients": 7
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 2,
+            "patients": 2
+          },
+          "12": {
+            "records": 16,
+            "patients": 11
+          }
+        },
+        "exact_token_counts": {
+          "I42.2": {
+            "records": 18,
+            "patients": 13
+          }
+        },
+        "patients_also_q210": 0,
+        "records_also_q210": 0,
+        "patients_with_q210_any_record": 0
+      },
+      "validation": {
+        "records": 6,
+        "patients": 2,
+        "ages": {
+          "<365d": {
+            "records": 0,
+            "patients": 0
+          },
+          "365-1824d": {
+            "records": 0,
+            "patients": 0
+          },
+          ">=1825d": {
+            "records": 6,
+            "patients": 2
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 0,
+            "patients": 0
+          },
+          "12": {
+            "records": 6,
+            "patients": 2
+          }
+        },
+        "exact_token_counts": {
+          "I42.2": {
+            "records": 6,
+            "patients": 2
+          }
+        },
+        "patients_also_q210": 0,
+        "records_also_q210": 0,
+        "patients_with_q210_any_record": 0
+      }
+    },
+    {
+      "base_code": "I42.9",
+      "mapped_exact_tokens": [
+        "I42.9"
+      ],
+      "train": {
+        "records": 17,
+        "patients": 11,
+        "ages": {
+          "<365d": {
+            "records": 0,
+            "patients": 0
+          },
+          "365-1824d": {
+            "records": 3,
+            "patients": 3
+          },
+          ">=1825d": {
+            "records": 14,
+            "patients": 8
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 0,
+            "patients": 0
+          },
+          "12": {
+            "records": 17,
+            "patients": 11
+          }
+        },
+        "exact_token_counts": {
+          "I42.9": {
+            "records": 17,
+            "patients": 11
+          }
+        },
+        "patients_also_q210": 0,
+        "records_also_q210": 0,
+        "patients_with_q210_any_record": 0
+      },
+      "validation": {
+        "records": 0,
+        "patients": 0,
+        "ages": {
+          "<365d": {
+            "records": 0,
+            "patients": 0
+          },
+          "365-1824d": {
+            "records": 0,
+            "patients": 0
+          },
+          ">=1825d": {
+            "records": 0,
+            "patients": 0
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 0,
+            "patients": 0
+          },
+          "12": {
+            "records": 0,
+            "patients": 0
+          }
+        },
+        "exact_token_counts": {
+          "I42.9": {
+            "records": 0,
+            "patients": 0
+          }
+        },
+        "patients_also_q210": 0,
+        "records_also_q210": 0,
+        "patients_with_q210_any_record": 0
+      }
+    },
+    {
+      "base_code": "Q24.8",
+      "mapped_exact_tokens": [
+        "Q24.8"
+      ],
+      "train": {
+        "records": 14,
+        "patients": 10,
+        "ages": {
+          "<365d": {
+            "records": 4,
+            "patients": 3
+          },
+          "365-1824d": {
+            "records": 2,
+            "patients": 2
+          },
+          ">=1825d": {
+            "records": 8,
+            "patients": 5
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 5,
+            "patients": 4
+          },
+          "12": {
+            "records": 9,
+            "patients": 6
+          }
+        },
+        "exact_token_counts": {
+          "Q24.8": {
+            "records": 14,
+            "patients": 10
+          }
+        },
+        "patients_also_q210": 0,
+        "records_also_q210": 0,
+        "patients_with_q210_any_record": 0
+      },
+      "validation": {
+        "records": 6,
+        "patients": 3,
+        "ages": {
+          "<365d": {
+            "records": 3,
+            "patients": 2
+          },
+          "365-1824d": {
+            "records": 0,
+            "patients": 0
+          },
+          ">=1825d": {
+            "records": 3,
+            "patients": 1
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 3,
+            "patients": 2
+          },
+          "12": {
+            "records": 3,
+            "patients": 1
+          }
+        },
+        "exact_token_counts": {
+          "Q24.8": {
+            "records": 6,
+            "patients": 3
+          }
+        },
+        "patients_also_q210": 0,
+        "records_also_q210": 0,
+        "patients_with_q210_any_record": 0
+      }
+    },
+    {
+      "base_code": "M30.3",
+      "mapped_exact_tokens": [
+        "M30.3"
+      ],
+      "train": {
+        "records": 134,
+        "patients": 116,
+        "ages": {
+          "<365d": {
+            "records": 24,
+            "patients": 20
+          },
+          "365-1824d": {
+            "records": 78,
+            "patients": 70
+          },
+          ">=1825d": {
+            "records": 32,
+            "patients": 26
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 39,
+            "patients": 34
+          },
+          "12": {
+            "records": 95,
+            "patients": 85
+          }
+        },
+        "exact_token_counts": {
+          "M30.3": {
+            "records": 134,
+            "patients": 116
+          }
+        },
+        "patients_also_q210": 0,
+        "records_also_q210": 0,
+        "patients_with_q210_any_record": 0
+      },
+      "validation": {
+        "records": 25,
+        "patients": 23,
+        "ages": {
+          "<365d": {
+            "records": 7,
+            "patients": 5
+          },
+          "365-1824d": {
+            "records": 15,
+            "patients": 15
+          },
+          ">=1825d": {
+            "records": 3,
+            "patients": 3
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 9,
+            "patients": 7
+          },
+          "12": {
+            "records": 16,
+            "patients": 16
+          }
+        },
+        "exact_token_counts": {
+          "M30.3": {
+            "records": 25,
+            "patients": 23
+          }
+        },
+        "patients_also_q210": 0,
+        "records_also_q210": 0,
+        "patients_with_q210_any_record": 0
+      }
+    },
+    {
+      "base_code": "Q21.0",
+      "mapped_exact_tokens": [
+        "Q21.0"
+      ],
+      "train": {
+        "records": 723,
+        "patients": 525,
+        "ages": {
+          "<365d": {
+            "records": 154,
+            "patients": 111
+          },
+          "365-1824d": {
+            "records": 357,
+            "patients": 252
+          },
+          ">=1825d": {
+            "records": 212,
+            "patients": 163
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 263,
+            "patients": 197
+          },
+          "12": {
+            "records": 460,
+            "patients": 379
+          }
+        },
+        "exact_token_counts": {
+          "Q21.0": {
+            "records": 723,
+            "patients": 525
+          }
+        },
+        "patients_also_q210": 525,
+        "records_also_q210": 723,
+        "patients_with_q210_any_record": 525
+      },
+      "validation": {
+        "records": 196,
+        "patients": 127,
+        "ages": {
+          "<365d": {
+            "records": 49,
+            "patients": 33
+          },
+          "365-1824d": {
+            "records": 107,
+            "patients": 64
+          },
+          ">=1825d": {
+            "records": 40,
+            "patients": 31
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 90,
+            "patients": 64
+          },
+          "12": {
+            "records": 106,
+            "patients": 82
+          }
+        },
+        "exact_token_counts": {
+          "Q21.0": {
+            "records": 196,
+            "patients": 127
+          }
+        },
+        "patients_also_q210": 127,
+        "records_also_q210": 196,
+        "patients_with_q210_any_record": 127
+      }
+    },
+    {
+      "base_code": "Q21.1",
+      "mapped_exact_tokens": [
+        "(FO) Q21.1",
+        "(OSD) Q21.1",
+        "Q21.1"
+      ],
+      "train": {
+        "records": 1158,
+        "patients": 845,
+        "ages": {
+          "<365d": {
+            "records": 210,
+            "patients": 152
+          },
+          "365-1824d": {
+            "records": 317,
+            "patients": 227
+          },
+          ">=1825d": {
+            "records": 631,
+            "patients": 466
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 319,
+            "patients": 249
+          },
+          "12": {
+            "records": 839,
+            "patients": 648
+          }
+        },
+        "exact_token_counts": {
+          "(FO) Q21.1": {
+            "records": 446,
+            "patients": 299
+          },
+          "(OSD) Q21.1": {
+            "records": 64,
+            "patients": 48
+          },
+          "Q21.1": {
+            "records": 657,
+            "patients": 505
+          }
+        },
+        "patients_also_q210": 122,
+        "records_also_q210": 191,
+        "patients_with_q210_any_record": 122
+      },
+      "validation": {
+        "records": 226,
+        "patients": 167,
+        "ages": {
+          "<365d": {
+            "records": 41,
+            "patients": 30
+          },
+          "365-1824d": {
+            "records": 69,
+            "patients": 51
+          },
+          ">=1825d": {
+            "records": 116,
+            "patients": 86
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 64,
+            "patients": 50
+          },
+          "12": {
+            "records": 162,
+            "patients": 126
+          }
+        },
+        "exact_token_counts": {
+          "(FO) Q21.1": {
+            "records": 78,
+            "patients": 54
+          },
+          "(OSD) Q21.1": {
+            "records": 11,
+            "patients": 11
+          },
+          "Q21.1": {
+            "records": 141,
+            "patients": 106
+          }
+        },
+        "patients_also_q210": 28,
+        "records_also_q210": 45,
+        "patients_with_q210_any_record": 28
+      }
+    },
+    {
+      "base_code": "Q21.2",
+      "mapped_exact_tokens": [
+        "Q21.2"
+      ],
+      "train": {
+        "records": 35,
+        "patients": 21,
+        "ages": {
+          "<365d": {
+            "records": 11,
+            "patients": 8
+          },
+          "365-1824d": {
+            "records": 11,
+            "patients": 5
+          },
+          ">=1825d": {
+            "records": 13,
+            "patients": 8
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 11,
+            "patients": 9
+          },
+          "12": {
+            "records": 24,
+            "patients": 14
+          }
+        },
+        "exact_token_counts": {
+          "Q21.2": {
+            "records": 35,
+            "patients": 21
+          }
+        },
+        "patients_also_q210": 1,
+        "records_also_q210": 2,
+        "patients_with_q210_any_record": 1
+      },
+      "validation": {
+        "records": 10,
+        "patients": 8,
+        "ages": {
+          "<365d": {
+            "records": 5,
+            "patients": 4
+          },
+          "365-1824d": {
+            "records": 3,
+            "patients": 2
+          },
+          ">=1825d": {
+            "records": 2,
+            "patients": 2
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 4,
+            "patients": 4
+          },
+          "12": {
+            "records": 6,
+            "patients": 6
+          }
+        },
+        "exact_token_counts": {
+          "Q21.2": {
+            "records": 10,
+            "patients": 8
+          }
+        },
+        "patients_also_q210": 0,
+        "records_also_q210": 0,
+        "patients_with_q210_any_record": 0
+      }
+    },
+    {
+      "base_code": "Q21.3",
+      "mapped_exact_tokens": [
+        "Q21.3"
+      ],
+      "train": {
+        "records": 72,
+        "patients": 38,
+        "ages": {
+          "<365d": {
+            "records": 19,
+            "patients": 10
+          },
+          "365-1824d": {
+            "records": 46,
+            "patients": 22
+          },
+          ">=1825d": {
+            "records": 7,
+            "patients": 6
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 48,
+            "patients": 21
+          },
+          "12": {
+            "records": 24,
+            "patients": 21
+          }
+        },
+        "exact_token_counts": {
+          "Q21.3": {
+            "records": 72,
+            "patients": 38
+          }
+        },
+        "patients_also_q210": 1,
+        "records_also_q210": 1,
+        "patients_with_q210_any_record": 1
+      },
+      "validation": {
+        "records": 10,
+        "patients": 9,
+        "ages": {
+          "<365d": {
+            "records": 5,
+            "patients": 5
+          },
+          "365-1824d": {
+            "records": 4,
+            "patients": 3
+          },
+          ">=1825d": {
+            "records": 1,
+            "patients": 1
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 3,
+            "patients": 3
+          },
+          "12": {
+            "records": 7,
+            "patients": 6
+          }
+        },
+        "exact_token_counts": {
+          "Q21.3": {
+            "records": 10,
+            "patients": 9
+          }
+        },
+        "patients_also_q210": 0,
+        "records_also_q210": 0,
+        "patients_with_q210_any_record": 0
+      }
+    },
+    {
+      "base_code": "Q22.1",
+      "mapped_exact_tokens": [
+        "Q22.1"
+      ],
+      "train": {
+        "records": 17,
+        "patients": 15,
+        "ages": {
+          "<365d": {
+            "records": 2,
+            "patients": 2
+          },
+          "365-1824d": {
+            "records": 7,
+            "patients": 6
+          },
+          ">=1825d": {
+            "records": 8,
+            "patients": 7
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 4,
+            "patients": 4
+          },
+          "12": {
+            "records": 13,
+            "patients": 12
+          }
+        },
+        "exact_token_counts": {
+          "Q22.1": {
+            "records": 17,
+            "patients": 15
+          }
+        },
+        "patients_also_q210": 6,
+        "records_also_q210": 6,
+        "patients_with_q210_any_record": 6
+      },
+      "validation": {
+        "records": 1,
+        "patients": 1,
+        "ages": {
+          "<365d": {
+            "records": 0,
+            "patients": 0
+          },
+          "365-1824d": {
+            "records": 0,
+            "patients": 0
+          },
+          ">=1825d": {
+            "records": 1,
+            "patients": 1
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 0,
+            "patients": 0
+          },
+          "12": {
+            "records": 1,
+            "patients": 1
+          }
+        },
+        "exact_token_counts": {
+          "Q22.1": {
+            "records": 1,
+            "patients": 1
+          }
+        },
+        "patients_also_q210": 1,
+        "records_also_q210": 1,
+        "patients_with_q210_any_record": 1
+      }
+    },
+    {
+      "base_code": "Q25.0",
+      "mapped_exact_tokens": [
+        "Q25.0"
+      ],
+      "train": {
+        "records": 236,
+        "patients": 182,
+        "ages": {
+          "<365d": {
+            "records": 73,
+            "patients": 56
+          },
+          "365-1824d": {
+            "records": 82,
+            "patients": 68
+          },
+          ">=1825d": {
+            "records": 81,
+            "patients": 58
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 92,
+            "patients": 75
+          },
+          "12": {
+            "records": 144,
+            "patients": 115
+          }
+        },
+        "exact_token_counts": {
+          "Q25.0": {
+            "records": 236,
+            "patients": 182
+          }
+        },
+        "patients_also_q210": 28,
+        "records_also_q210": 36,
+        "patients_with_q210_any_record": 28
+      },
+      "validation": {
+        "records": 58,
+        "patients": 43,
+        "ages": {
+          "<365d": {
+            "records": 24,
+            "patients": 17
+          },
+          "365-1824d": {
+            "records": 20,
+            "patients": 16
+          },
+          ">=1825d": {
+            "records": 14,
+            "patients": 10
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 29,
+            "patients": 20
+          },
+          "12": {
+            "records": 29,
+            "patients": 24
+          }
+        },
+        "exact_token_counts": {
+          "Q25.0": {
+            "records": 58,
+            "patients": 43
+          }
+        },
+        "patients_also_q210": 5,
+        "records_also_q210": 6,
+        "patients_with_q210_any_record": 5
+      }
+    },
+    {
+      "base_code": "Q25.6",
+      "mapped_exact_tokens": [
+        "Q25.6"
+      ],
+      "train": {
+        "records": 14,
+        "patients": 11,
+        "ages": {
+          "<365d": {
+            "records": 5,
+            "patients": 3
+          },
+          "365-1824d": {
+            "records": 2,
+            "patients": 2
+          },
+          ">=1825d": {
+            "records": 7,
+            "patients": 6
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 3,
+            "patients": 2
+          },
+          "12": {
+            "records": 11,
+            "patients": 10
+          }
+        },
+        "exact_token_counts": {
+          "Q25.6": {
+            "records": 14,
+            "patients": 11
+          }
+        },
+        "patients_also_q210": 1,
+        "records_also_q210": 1,
+        "patients_with_q210_any_record": 1
+      },
+      "validation": {
+        "records": 0,
+        "patients": 0,
+        "ages": {
+          "<365d": {
+            "records": 0,
+            "patients": 0
+          },
+          "365-1824d": {
+            "records": 0,
+            "patients": 0
+          },
+          ">=1825d": {
+            "records": 0,
+            "patients": 0
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 0,
+            "patients": 0
+          },
+          "12": {
+            "records": 0,
+            "patients": 0
+          }
+        },
+        "exact_token_counts": {
+          "Q25.6": {
+            "records": 0,
+            "patients": 0
+          }
+        },
+        "patients_also_q210": 0,
+        "records_also_q210": 0,
+        "patients_with_q210_any_record": 0
+      }
+    },
+    {
+      "base_code": "I37.0",
+      "mapped_exact_tokens": [
+        "I37.0"
+      ],
+      "train": {
+        "records": 62,
+        "patients": 51,
+        "ages": {
+          "<365d": {
+            "records": 12,
+            "patients": 11
+          },
+          "365-1824d": {
+            "records": 32,
+            "patients": 23
+          },
+          ">=1825d": {
+            "records": 18,
+            "patients": 17
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 16,
+            "patients": 15
+          },
+          "12": {
+            "records": 46,
+            "patients": 41
+          }
+        },
+        "exact_token_counts": {
+          "I37.0": {
+            "records": 62,
+            "patients": 51
+          }
+        },
+        "patients_also_q210": 10,
+        "records_also_q210": 11,
+        "patients_with_q210_any_record": 10
+      },
+      "validation": {
+        "records": 8,
+        "patients": 6,
+        "ages": {
+          "<365d": {
+            "records": 3,
+            "patients": 3
+          },
+          "365-1824d": {
+            "records": 5,
+            "patients": 3
+          },
+          ">=1825d": {
+            "records": 0,
+            "patients": 0
+          }
+        },
+        "leads": {
+          "9": {
+            "records": 3,
+            "patients": 3
+          },
+          "12": {
+            "records": 5,
+            "patients": 3
+          }
+        },
+        "exact_token_counts": {
+          "I37.0": {
+            "records": 8,
+            "patients": 6
+          }
+        },
+        "patients_also_q210": 0,
+        "records_also_q210": 0,
+        "patients_with_q210_any_record": 0
+      }
+    }
+  ]
+}

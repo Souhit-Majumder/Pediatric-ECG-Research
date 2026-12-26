@@ -1,0 +1,623 @@
+{
+  "age_groups": "days at recording: [0,365), [365,1825), [1825,infinity)",
+  "patient_cross_group_count": 1,
+  "validation_records": 2169,
+  "reserved_patients_evaluated": 0,
+  "bootstrap": "1000 patient-cluster resamples per age group, seed 42, paired across models; percentile intervals; invalid denominators omitted",
+  "selection": "within each age group, joint TP and joint FP; select original-model score nearest pool median, ties ECG ID; no repeated patients, joint TP groups first",
+  "models": [
+    {
+      "name": "original",
+      "threshold": 0.5,
+      "checkpoint_sha256": "3c3c26eedd443efe06e26468f1ea61ea20fa97c438098e14b1cc93e9113cb02a"
+    },
+    {
+      "name": "weight_3_57",
+      "threshold": 0.45,
+      "checkpoint_sha256": "60df59be04108a919c625d6720023dadfd895de0592ccabe98f0f9cf0f7b95f2"
+    }
+  ],
+  "overall": [
+    {
+      "tp": 166,
+      "fp": 477,
+      "fn": 30,
+      "tn": 1496,
+      "sensitivity": 0.8469387755102041,
+      "specificity": 0.7582361885453623,
+      "precision": 0.2581648522550544,
+      "f1": 0.3957091775923719,
+      "auroc": 0.8908297733690537,
+      "average_precision": 0.574797230169106
+    },
+    {
+      "tp": 127,
+      "fp": 98,
+      "fn": 69,
+      "tn": 1875,
+      "sensitivity": 0.6479591836734694,
+      "specificity": 0.9503294475418145,
+      "precision": 0.5644444444444444,
+      "f1": 0.6033254156769596,
+      "auroc": 0.8876283914478108,
+      "average_precision": 0.590762365936114
+    }
+  ],
+  "groups": [
+    {
+      "group": "Under 1 year",
+      "lower_days": 0,
+      "upper_days_exclusive": 365,
+      "records": 189,
+      "patients": 143,
+      "positive_records": 49,
+      "positive_patients": 33,
+      "nine_lead_records": 145,
+      "twelve_lead_records": 44,
+      "models": [
+        {
+          "name": "original",
+          "threshold": 0.5,
+          "metrics": {
+            "tp": 47,
+            "fp": 104,
+            "fn": 2,
+            "tn": 36,
+            "sensitivity": 0.9591836734693877,
+            "specificity": 0.2571428571428571,
+            "precision": 0.31125827814569534,
+            "f1": 0.47,
+            "auroc": 0.8185131195335278,
+            "average_precision": 0.681401423116585
+          },
+          "patient_bootstrap_95pct": {
+            "sensitivity": {
+              "low": 0.8888364779874214,
+              "high": 1.0,
+              "valid": 1000
+            },
+            "specificity": {
+              "low": 0.18492605357298664,
+              "high": 0.3381377974543442,
+              "valid": 1000
+            },
+            "precision": {
+              "low": 0.19704838956663775,
+              "high": 0.4267142857142857,
+              "valid": 1000
+            }
+          }
+        },
+        {
+          "name": "weight_3_57",
+          "threshold": 0.45,
+          "metrics": {
+            "tp": 41,
+            "fp": 26,
+            "fn": 8,
+            "tn": 114,
+            "sensitivity": 0.8367346938775511,
+            "specificity": 0.8142857142857143,
+            "precision": 0.6119402985074627,
+            "f1": 0.7068965517241379,
+            "auroc": 0.8486880466472303,
+            "average_precision": 0.7150390149092629
+          },
+          "patient_bootstrap_95pct": {
+            "sensitivity": {
+              "low": 0.6955685618729097,
+              "high": 0.9347826086956522,
+              "valid": 1000
+            },
+            "specificity": {
+              "low": 0.7481088280060882,
+              "high": 0.8785929584599798,
+              "valid": 1000
+            },
+            "precision": {
+              "low": 0.43394654088050316,
+              "high": 0.7619929453262786,
+              "valid": 1000
+            }
+          }
+        }
+      ],
+      "formats": {
+        "9": {
+          "records": 145,
+          "patients": 112,
+          "positive_records": 37,
+          "positive_patients": 25,
+          "models": [
+            {
+              "tp": 35,
+              "fp": 76,
+              "fn": 2,
+              "tn": 32,
+              "sensitivity": 0.9459459459459459,
+              "specificity": 0.2962962962962963,
+              "precision": 0.3153153153153153,
+              "f1": 0.47297297297297297,
+              "auroc": 0.8300800800800802,
+              "average_precision": 0.6792314731941594
+            },
+            {
+              "tp": 30,
+              "fp": 16,
+              "fn": 7,
+              "tn": 92,
+              "sensitivity": 0.8108108108108109,
+              "specificity": 0.8518518518518519,
+              "precision": 0.6521739130434783,
+              "f1": 0.7228915662650602,
+              "auroc": 0.854104104104104,
+              "average_precision": 0.7458628872031461
+            }
+          ]
+        },
+        "12": {
+          "records": 44,
+          "patients": 43,
+          "positive_records": 12,
+          "positive_patients": 12,
+          "models": [
+            {
+              "tp": 12,
+              "fp": 28,
+              "fn": 0,
+              "tn": 4,
+              "sensitivity": 1.0,
+              "specificity": 0.125,
+              "precision": 0.3,
+              "f1": 0.46153846153846156,
+              "auroc": 0.8046875,
+              "average_precision": 0.7488176289034133
+            },
+            {
+              "tp": 11,
+              "fp": 10,
+              "fn": 1,
+              "tn": 22,
+              "sensitivity": 0.9166666666666666,
+              "specificity": 0.6875,
+              "precision": 0.5238095238095238,
+              "f1": 0.6666666666666666,
+              "auroc": 0.8385416666666667,
+              "average_precision": 0.6966050533116473
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "1 to under 5 years",
+      "lower_days": 365,
+      "upper_days_exclusive": 1825,
+      "records": 454,
+      "patients": 355,
+      "positive_records": 107,
+      "positive_patients": 64,
+      "nine_lead_records": 116,
+      "twelve_lead_records": 338,
+      "models": [
+        {
+          "name": "original",
+          "threshold": 0.5,
+          "metrics": {
+            "tp": 96,
+            "fp": 171,
+            "fn": 11,
+            "tn": 176,
+            "sensitivity": 0.897196261682243,
+            "specificity": 0.5072046109510087,
+            "precision": 0.3595505617977528,
+            "f1": 0.5133689839572193,
+            "auroc": 0.8373777909450834,
+            "average_precision": 0.6716491694341098
+          },
+          "patient_bootstrap_95pct": {
+            "sensitivity": {
+              "low": 0.81,
+              "high": 0.9750051652892562,
+              "valid": 1000
+            },
+            "specificity": {
+              "low": 0.4424751192346925,
+              "high": 0.5730362233774945,
+              "valid": 1000
+            },
+            "precision": {
+              "low": 0.27692307692307694,
+              "high": 0.44525135628620593,
+              "valid": 1000
+            }
+          }
+        },
+        {
+          "name": "weight_3_57",
+          "threshold": 0.45,
+          "metrics": {
+            "tp": 75,
+            "fp": 43,
+            "fn": 32,
+            "tn": 304,
+            "sensitivity": 0.7009345794392523,
+            "specificity": 0.8760806916426513,
+            "precision": 0.635593220338983,
+            "f1": 0.6666666666666666,
+            "auroc": 0.8535915322254841,
+            "average_precision": 0.6868673859771607
+          },
+          "patient_bootstrap_95pct": {
+            "sensitivity": {
+              "low": 0.5865301724137931,
+              "high": 0.808707268503153,
+              "valid": 1000
+            },
+            "specificity": {
+              "low": 0.8352932675960558,
+              "high": 0.9113282533424318,
+              "valid": 1000
+            },
+            "precision": {
+              "low": 0.5221142747210465,
+              "high": 0.7413272727272726,
+              "valid": 1000
+            }
+          }
+        }
+      ],
+      "formats": {
+        "9": {
+          "records": 116,
+          "patients": 95,
+          "positive_records": 50,
+          "positive_patients": 37,
+          "models": [
+            {
+              "tp": 49,
+              "fp": 39,
+              "fn": 1,
+              "tn": 27,
+              "sensitivity": 0.98,
+              "specificity": 0.4090909090909091,
+              "precision": 0.5568181818181818,
+              "f1": 0.7101449275362319,
+              "auroc": 0.8781818181818182,
+              "average_precision": 0.8358248673247444
+            },
+            {
+              "tp": 40,
+              "fp": 10,
+              "fn": 10,
+              "tn": 56,
+              "sensitivity": 0.8,
+              "specificity": 0.8484848484848485,
+              "precision": 0.8,
+              "f1": 0.8,
+              "auroc": 0.9051515151515152,
+              "average_precision": 0.8746176790876046
+            }
+          ]
+        },
+        "12": {
+          "records": 338,
+          "patients": 280,
+          "positive_records": 57,
+          "positive_patients": 41,
+          "models": [
+            {
+              "tp": 47,
+              "fp": 132,
+              "fn": 10,
+              "tn": 149,
+              "sensitivity": 0.8245614035087719,
+              "specificity": 0.5302491103202847,
+              "precision": 0.26256983240223464,
+              "f1": 0.3983050847457627,
+              "auroc": 0.7846662920646812,
+              "average_precision": 0.527881472483638
+            },
+            {
+              "tp": 35,
+              "fp": 33,
+              "fn": 22,
+              "tn": 248,
+              "sensitivity": 0.6140350877192983,
+              "specificity": 0.8825622775800712,
+              "precision": 0.5147058823529411,
+              "f1": 0.56,
+              "auroc": 0.8035212586626709,
+              "average_precision": 0.5234325452093272
+            }
+          ]
+        }
+      }
+    },
+    {
+      "group": "5 years and older",
+      "lower_days": 1825,
+      "upper_days_exclusive": null,
+      "records": 1526,
+      "patients": 1249,
+      "positive_records": 40,
+      "positive_patients": 31,
+      "nine_lead_records": 20,
+      "twelve_lead_records": 1506,
+      "models": [
+        {
+          "name": "original",
+          "threshold": 0.5,
+          "metrics": {
+            "tp": 23,
+            "fp": 202,
+            "fn": 17,
+            "tn": 1284,
+            "sensitivity": 0.575,
+            "specificity": 0.8640646029609691,
+            "precision": 0.10222222222222223,
+            "f1": 0.17358490566037735,
+            "auroc": 0.8181864064602961,
+            "average_precision": 0.24341960615394556
+          },
+          "patient_bootstrap_95pct": {
+            "sensitivity": {
+              "low": 0.4,
+              "high": 0.75,
+              "valid": 1000
+            },
+            "specificity": {
+              "low": 0.8430302251705128,
+              "high": 0.8833543714970381,
+              "valid": 1000
+            },
+            "precision": {
+              "low": 0.06033893913698889,
+              "high": 0.14623237087859728,
+              "valid": 1000
+            }
+          }
+        },
+        {
+          "name": "weight_3_57",
+          "threshold": 0.45,
+          "metrics": {
+            "tp": 11,
+            "fp": 29,
+            "fn": 29,
+            "tn": 1457,
+            "sensitivity": 0.275,
+            "specificity": 0.9804845222072678,
+            "precision": 0.275,
+            "f1": 0.275,
+            "auroc": 0.8072173620457604,
+            "average_precision": 0.20739561878029567
+          },
+          "patient_bootstrap_95pct": {
+            "sensitivity": {
+              "low": 0.1332894736842105,
+              "high": 0.4286525974025973,
+              "valid": 1000
+            },
+            "specificity": {
+              "low": 0.9729477715337124,
+              "high": 0.9874589067541852,
+              "valid": 1000
+            },
+            "precision": {
+              "low": 0.1388888888888889,
+              "high": 0.4359375,
+              "valid": 1000
+            }
+          }
+        }
+      ],
+      "formats": {
+        "9": {
+          "records": 20,
+          "patients": 19,
+          "positive_records": 3,
+          "positive_patients": 2,
+          "models": [
+            {
+              "tp": 1,
+              "fp": 6,
+              "fn": 2,
+              "tn": 11,
+              "sensitivity": 0.3333333333333333,
+              "specificity": 0.6470588235294118,
+              "precision": 0.14285714285714285,
+              "f1": 0.2,
+              "auroc": 0.6470588235294117,
+              "average_precision": 0.3176638176638177
+            },
+            {
+              "tp": 0,
+              "fp": 0,
+              "fn": 3,
+              "tn": 17,
+              "sensitivity": 0.0,
+              "specificity": 1.0,
+              "precision": null,
+              "f1": 0.0,
+              "auroc": 0.4117647058823529,
+              "average_precision": 0.16278166278166278
+            }
+          ]
+        },
+        "12": {
+          "records": 1506,
+          "patients": 1232,
+          "positive_records": 37,
+          "positive_patients": 29,
+          "models": [
+            {
+              "tp": 22,
+              "fp": 196,
+              "fn": 15,
+              "tn": 1273,
+              "sensitivity": 0.5945945945945946,
+              "specificity": 0.866575901974132,
+              "precision": 0.10091743119266056,
+              "f1": 0.17254901960784313,
+              "auroc": 0.8204698912663514,
+              "average_precision": 0.24767386967511404
+            },
+            {
+              "tp": 11,
+              "fp": 29,
+              "fn": 26,
+              "tn": 1440,
+              "sensitivity": 0.2972972972972973,
+              "specificity": 0.9802586793737236,
+              "precision": 0.275,
+              "f1": 0.2857142857142857,
+              "auroc": 0.8217577686604236,
+              "average_precision": 0.22085673557621358
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "cases": [
+    {
+      "group": "Under 1 year",
+      "outcome": "joint_tp",
+      "pool": 41,
+      "selection_median_original_score": 0.968498945236206,
+      "ecg_id": "P02195_E03",
+      "patient_id": "P02195",
+      "age_days": 170,
+      "original_leads": 12,
+      "label": 1,
+      "models": [
+        {
+          "score": 0.968498945236206,
+          "peak_time_s": 0.732,
+          "raw_cam_max": 0.13662277162075043
+        },
+        {
+          "score": 0.6026706099510193,
+          "peak_time_s": 0.786,
+          "raw_cam_max": 0.06124221533536911
+        }
+      ]
+    },
+    {
+      "group": "1 to under 5 years",
+      "outcome": "joint_tp",
+      "pool": 75,
+      "selection_median_original_score": 0.9320443868637085,
+      "ecg_id": "P01693_E11",
+      "patient_id": "P01693",
+      "age_days": 880,
+      "original_leads": 12,
+      "label": 1,
+      "models": [
+        {
+          "score": 0.9320443868637085,
+          "peak_time_s": 2.69,
+          "raw_cam_max": 0.05631978437304497
+        },
+        {
+          "score": 0.6932941675186157,
+          "peak_time_s": 1.548,
+          "raw_cam_max": 0.031153883785009384
+        }
+      ]
+    },
+    {
+      "group": "5 years and older",
+      "outcome": "joint_tp",
+      "pool": 11,
+      "selection_median_original_score": 0.8155658841133118,
+      "ecg_id": "P00912_E01",
+      "patient_id": "P00912",
+      "age_days": 2220,
+      "original_leads": 12,
+      "label": 1,
+      "models": [
+        {
+          "score": 0.8155658841133118,
+          "peak_time_s": 3.776,
+          "raw_cam_max": 0.06600607931613922
+        },
+        {
+          "score": 0.45983192324638367,
+          "peak_time_s": 3.83,
+          "raw_cam_max": 0.023609623312950134
+        }
+      ]
+    },
+    {
+      "group": "Under 1 year",
+      "outcome": "joint_fp",
+      "pool": 26,
+      "selection_median_original_score": 0.9309952259063721,
+      "ecg_id": "P08026_E01",
+      "patient_id": "P08026",
+      "age_days": 64,
+      "original_leads": 9,
+      "label": 0,
+      "models": [
+        {
+          "score": 0.9370396137237549,
+          "peak_time_s": 2.2,
+          "raw_cam_max": 0.09248435497283936
+        },
+        {
+          "score": 0.5538313984870911,
+          "peak_time_s": 1.168,
+          "raw_cam_max": 0.036072857677936554
+        }
+      ]
+    },
+    {
+      "group": "1 to under 5 years",
+      "outcome": "joint_fp",
+      "pool": 42,
+      "selection_median_original_score": 0.8711663484573364,
+      "ecg_id": "P05556_E01",
+      "patient_id": "P05556",
+      "age_days": 574,
+      "original_leads": 9,
+      "label": 0,
+      "models": [
+        {
+          "score": 0.8687260150909424,
+          "peak_time_s": 2.038,
+          "raw_cam_max": 0.05906471237540245
+        },
+        {
+          "score": 0.5391573905944824,
+          "peak_time_s": 0.19,
+          "raw_cam_max": 0.018805641680955887
+        }
+      ]
+    },
+    {
+      "group": "5 years and older",
+      "outcome": "joint_fp",
+      "pool": 28,
+      "selection_median_original_score": 0.8319227695465088,
+      "ecg_id": "P11280_E01",
+      "patient_id": "P11280",
+      "age_days": 2433,
+      "original_leads": 12,
+      "label": 0,
+      "models": [
+        {
+          "score": 0.8229280114173889,
+          "peak_time_s": 4.212,
+          "raw_cam_max": 0.06310850381851196
+        },
+        {
+          "score": 0.569564700126648,
+          "peak_time_s": 4.212,
+          "raw_cam_max": 0.04015756770968437
+        }
+      ]
+    }
+  ]
+}

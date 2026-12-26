@@ -1,0 +1,526 @@
+{
+  "selection": "Pools in listed order; within each pool choose original-model score closest to pool median, tie ECG ID; exclude patients already selected; no visual selection.",
+  "target": "Exact Q21.0 token in linked inpatient diagnoses",
+  "statement": "Exact A1 token in AHA_code; ECGCode.csv maps A1 to Normal ECG; retain all other statement tokens",
+  "validation_records": 2169,
+  "heldout_patients_evaluated": 0,
+  "setting": "First 2500 samples at 500 Hz; nine shared leads; per-lead mean-centering; Week 5 positive-logit Grad-CAM",
+  "model_checkpoints": [
+    {
+      "name": "original",
+      "threshold": 0.5,
+      "sha256": "3c3c26eedd443efe06e26468f1ea61ea20fa97c438098e14b1cc93e9113cb02a"
+    },
+    {
+      "name": "weight_3_57",
+      "threshold": 0.45,
+      "sha256": "60df59be04108a919c625d6720023dadfd895de0592ccabe98f0f9cf0f7b95f2"
+    }
+  ],
+  "group_counts": {
+    "validation_all": {
+      "records": 2169,
+      "patients": 1746
+    },
+    "q210": {
+      "records": 196,
+      "patients": 127
+    },
+    "q210_normal_statement": {
+      "records": 34,
+      "patients": 32
+    },
+    "no_q210_normal_statement": {
+      "records": 261,
+      "patients": 244
+    },
+    "joint_false_negative": {
+      "records": 30,
+      "patients": 23
+    },
+    "joint_false_negative_normal_statement": {
+      "records": 10,
+      "patients": 9
+    },
+    "joint_false_negative_age_1825_plus": {
+      "records": 17,
+      "patients": 14
+    },
+    "original_tp_experimental_fn": {
+      "records": 39,
+      "patients": 32
+    },
+    "joint_false_positive": {
+      "records": 96,
+      "patients": 89
+    },
+    "joint_false_positive_9lead": {
+      "records": 26,
+      "patients": 25
+    },
+    "joint_false_positive_12lead": {
+      "records": 70,
+      "patients": 67
+    },
+    "joint_true_positive_normal_statement": {
+      "records": 13,
+      "patients": 13
+    },
+    "joint_true_negative_normal_statement": {
+      "records": 204,
+      "patients": 190
+    }
+  },
+  "error_strata": {
+    "joint_fn": {
+      "under_365d": {
+        "records": 2,
+        "patients": 2
+      },
+      "365_to_1824d": {
+        "records": 11,
+        "patients": 7
+      },
+      "1825d_plus": {
+        "records": 17,
+        "patients": 14
+      },
+      "9lead": {
+        "records": 5,
+        "patients": 5
+      },
+      "12lead": {
+        "records": 25,
+        "patients": 18
+      }
+    },
+    "joint_fp": {
+      "under_365d": {
+        "records": 26,
+        "patients": 24
+      },
+      "365_to_1824d": {
+        "records": 42,
+        "patients": 38
+      },
+      "1825d_plus": {
+        "records": 28,
+        "patients": 27
+      },
+      "9lead": {
+        "records": 26,
+        "patients": 25
+      },
+      "12lead": {
+        "records": 70,
+        "patients": 67
+      }
+    },
+    "original_tp_experimental_fn": {
+      "under_365d": {
+        "records": 6,
+        "patients": 6
+      },
+      "365_to_1824d": {
+        "records": 21,
+        "patients": 15
+      },
+      "1825d_plus": {
+        "records": 12,
+        "patients": 11
+      },
+      "9lead": {
+        "records": 15,
+        "patients": 13
+      },
+      "12lead": {
+        "records": 24,
+        "patients": 22
+      }
+    }
+  },
+  "cases": [
+    {
+      "category": "joint_fn_normal_statement",
+      "pool_records": 10,
+      "pool_patients": 9,
+      "median_original_score": 0.25116783380508423,
+      "ecg_id": "P00203_E01",
+      "patient_id": "P00203",
+      "age_days": 2297,
+      "original_leads": 12,
+      "label": 1,
+      "recorded_icd10": [
+        "Q21.0",
+        "Q21.1"
+      ],
+      "recorded_aha_tokens": [
+        "A1"
+      ],
+      "recorded_aha_descriptions": [
+        {
+          "token": "A1",
+          "descriptions": [
+            "Normal ECG"
+          ]
+        }
+      ],
+      "recorded_chn_tokens": [
+        "A1"
+      ],
+      "models": [
+        {
+          "name": "original",
+          "score": 0.24585707485675812,
+          "threshold": 0.5,
+          "outcome": "FN",
+          "cam_peak_s": 0.734,
+          "cam_max": 0.03869686648249626
+        },
+        {
+          "name": "weight_3_57",
+          "score": 0.11759742349386215,
+          "threshold": 0.45,
+          "outcome": "FN",
+          "cam_peak_s": 1.494,
+          "cam_max": 0.0020735622383654118
+        }
+      ],
+      "input_window_seconds": [
+        0,
+        5
+      ],
+      "figure": "figures/joint_fn_normal_statement_P00203_E01.png"
+    },
+    {
+      "category": "joint_fn_older_non_normal_statement",
+      "pool_records": 7,
+      "pool_patients": 6,
+      "median_original_score": 0.3739096522331238,
+      "ecg_id": "P00784_E01",
+      "patient_id": "P00784",
+      "age_days": 4759,
+      "original_leads": 12,
+      "label": 1,
+      "recorded_icd10": [
+        "Q21.0"
+      ],
+      "recorded_aha_tokens": [
+        "L146"
+      ],
+      "recorded_aha_descriptions": [
+        {
+          "token": "L146",
+          "descriptions": [
+            "ST deviation with T-wave change"
+          ]
+        }
+      ],
+      "recorded_chn_tokens": [
+        "L122"
+      ],
+      "models": [
+        {
+          "name": "original",
+          "score": 0.3739096522331238,
+          "threshold": 0.5,
+          "outcome": "FN",
+          "cam_peak_s": 0.406,
+          "cam_max": 0.036821965128183365
+        },
+        {
+          "name": "weight_3_57",
+          "score": 0.11799688637256622,
+          "threshold": 0.45,
+          "outcome": "FN",
+          "cam_peak_s": 1.114,
+          "cam_max": 0.0010795050766319036
+        }
+      ],
+      "input_window_seconds": [
+        0,
+        5
+      ],
+      "figure": "figures/joint_fn_older_non_normal_statement_P00784_E01.png"
+    },
+    {
+      "category": "original_tp_experimental_fn",
+      "pool_records": 39,
+      "pool_patients": 32,
+      "median_original_score": 0.7478659749031067,
+      "ecg_id": "P02051_E01",
+      "patient_id": "P02051",
+      "age_days": 3386,
+      "original_leads": 12,
+      "label": 1,
+      "recorded_icd10": [
+        "I37.1",
+        "Q21.0",
+        "Q22.1"
+      ],
+      "recorded_aha_tokens": [
+        "A2"
+      ],
+      "recorded_aha_descriptions": [
+        {
+          "token": "A2",
+          "descriptions": [
+            "Otherwise normal ECG"
+          ]
+        }
+      ],
+      "recorded_chn_tokens": [
+        "A2"
+      ],
+      "models": [
+        {
+          "name": "original",
+          "score": 0.7478660941123962,
+          "threshold": 0.5,
+          "outcome": "TP",
+          "cam_peak_s": 1.06,
+          "cam_max": 0.2106444239616394
+        },
+        {
+          "name": "weight_3_57",
+          "score": 0.31995537877082825,
+          "threshold": 0.45,
+          "outcome": "FN",
+          "cam_peak_s": 1.112,
+          "cam_max": 0.087696373462677
+        }
+      ],
+      "input_window_seconds": [
+        0,
+        5
+      ],
+      "figure": "figures/original_tp_experimental_fn_P02051_E01.png"
+    },
+    {
+      "category": "joint_fp_9lead",
+      "pool_records": 26,
+      "pool_patients": 25,
+      "median_original_score": 0.8995034098625183,
+      "ecg_id": "P01026_E01",
+      "patient_id": "P01026",
+      "age_days": 35,
+      "original_leads": 9,
+      "label": 0,
+      "recorded_icd10": [
+        "(OSD) Q21.1",
+        "I05.0",
+        "J18.9",
+        "Q63.9",
+        "R17"
+      ],
+      "recorded_aha_tokens": [
+        "K141",
+        "K143",
+        "L146"
+      ],
+      "recorded_aha_descriptions": [
+        {
+          "token": "K141",
+          "descriptions": [
+            "Right atrial enlargement"
+          ]
+        },
+        {
+          "token": "K143",
+          "descriptions": [
+            "Right ventricular hypertrophy"
+          ]
+        },
+        {
+          "token": "L146",
+          "descriptions": [
+            "ST deviation with T-wave change"
+          ]
+        }
+      ],
+      "recorded_chn_tokens": [
+        "K115",
+        "K118",
+        "L122"
+      ],
+      "models": [
+        {
+          "name": "original",
+          "score": 0.904793381690979,
+          "threshold": 0.5,
+          "outcome": "FP",
+          "cam_peak_s": 1.004,
+          "cam_max": 0.06597304344177246
+        },
+        {
+          "name": "weight_3_57",
+          "score": 0.5090110301971436,
+          "threshold": 0.45,
+          "outcome": "FP",
+          "cam_peak_s": 0.952,
+          "cam_max": 0.02401985228061676
+        }
+      ],
+      "input_window_seconds": [
+        0,
+        5
+      ],
+      "figure": "figures/joint_fp_9lead_P01026_E01.png"
+    },
+    {
+      "category": "joint_fp_12lead",
+      "pool_records": 70,
+      "pool_patients": 67,
+      "median_original_score": 0.8623536229133606,
+      "ecg_id": "P03969_E01",
+      "patient_id": "P03969",
+      "age_days": 2536,
+      "original_leads": 12,
+      "label": 0,
+      "recorded_icd10": [
+        "H50.3",
+        "H52.7"
+      ],
+      "recorded_aha_tokens": [
+        "Sinoatrial node to atrial internal migratory rhythm"
+      ],
+      "recorded_aha_descriptions": [
+        {
+          "token": "Sinoatrial node to atrial internal migratory rhythm",
+          "descriptions": []
+        }
+      ],
+      "recorded_chn_tokens": [
+        "D24"
+      ],
+      "models": [
+        {
+          "name": "original",
+          "score": 0.8627824783325195,
+          "threshold": 0.5,
+          "outcome": "FP",
+          "cam_peak_s": 2.906,
+          "cam_max": 0.06194208562374115
+        },
+        {
+          "name": "weight_3_57",
+          "score": 0.688349723815918,
+          "threshold": 0.45,
+          "outcome": "FP",
+          "cam_peak_s": 2.852,
+          "cam_max": 0.03590981662273407
+        }
+      ],
+      "input_window_seconds": [
+        0,
+        5
+      ],
+      "figure": "figures/joint_fp_12lead_P03969_E01.png"
+    },
+    {
+      "category": "joint_tp_normal_statement",
+      "pool_records": 13,
+      "pool_patients": 13,
+      "median_original_score": 0.9072726964950562,
+      "ecg_id": "P00195_E02",
+      "patient_id": "P00195",
+      "age_days": 1024,
+      "original_leads": 9,
+      "label": 1,
+      "recorded_icd10": [
+        "Q21.0",
+        "R51"
+      ],
+      "recorded_aha_tokens": [
+        "A1"
+      ],
+      "recorded_aha_descriptions": [
+        {
+          "token": "A1",
+          "descriptions": [
+            "Normal ECG"
+          ]
+        }
+      ],
+      "recorded_chn_tokens": [
+        "A1"
+      ],
+      "models": [
+        {
+          "name": "original",
+          "score": 0.9072726964950562,
+          "threshold": 0.5,
+          "outcome": "TP",
+          "cam_peak_s": 1.93,
+          "cam_max": 0.09274663776159286
+        },
+        {
+          "name": "weight_3_57",
+          "score": 0.6899216175079346,
+          "threshold": 0.45,
+          "outcome": "TP",
+          "cam_peak_s": 1.982,
+          "cam_max": 0.04093725234270096
+        }
+      ],
+      "input_window_seconds": [
+        0,
+        5
+      ],
+      "figure": "figures/joint_tp_normal_statement_P00195_E02.png"
+    },
+    {
+      "category": "joint_tn_normal_statement",
+      "pool_records": 204,
+      "pool_patients": 190,
+      "median_original_score": 0.14178238809108734,
+      "ecg_id": "P02294_E02",
+      "patient_id": "P02294",
+      "age_days": 5050,
+      "original_leads": 12,
+      "label": 0,
+      "recorded_icd10": [
+        "J32.9",
+        "J34.2",
+        "J35.2"
+      ],
+      "recorded_aha_tokens": [
+        "A1"
+      ],
+      "recorded_aha_descriptions": [
+        {
+          "token": "A1",
+          "descriptions": [
+            "Normal ECG"
+          ]
+        }
+      ],
+      "recorded_chn_tokens": [
+        "A1"
+      ],
+      "models": [
+        {
+          "name": "original",
+          "score": 0.14115296304225922,
+          "threshold": 0.5,
+          "outcome": "TN",
+          "cam_peak_s": 2.038,
+          "cam_max": 0.04473554715514183
+        },
+        {
+          "name": "weight_3_57",
+          "score": 0.06054254248738289,
+          "threshold": 0.45,
+          "outcome": "TN",
+          "cam_peak_s": 4.538,
+          "cam_max": 0.0008682911284267902
+        }
+      ],
+      "input_window_seconds": [
+        0,
+        5
+      ],
+      "figure": "figures/joint_tn_normal_statement_P02294_E02.png"
+    }
+  ]
+}
