@@ -165,7 +165,7 @@ def plot_curves(all_results, plot_dir):
 def main():
     current_dir = os.path.dirname(os.path.abspath(__file__))
     project_root = os.path.dirname(os.path.dirname(current_dir))
-    data_dir = os.path.join(project_root, "Child_ECG", "Child_ecg")
+    data_dir = os.path.join(project_root, "ECG-Dataset", "Child_ecg")
     plot_dir = os.path.join(project_root, "Docs", "Week5", "plots")
     
     # Proper Training: 5 epochs for all

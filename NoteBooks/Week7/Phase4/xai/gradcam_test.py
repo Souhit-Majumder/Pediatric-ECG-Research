@@ -90,7 +90,7 @@ def test_gradcam_one_ecg():
     print("Initializing Grad-CAM test...")
     current_dir = os.path.dirname(os.path.abspath(__file__))
     project_root = os.path.abspath(os.path.join(current_dir, "../../../.."))
-    data_dir = os.path.join(project_root, "Child_ECG", "Child_ecg")
+    data_dir = os.path.join(project_root, "ECG-Dataset", "Child_ecg")
     
     test_recs = patient_level_split(data_dir)
     print(f"Loaded {len(test_recs)} test records.")

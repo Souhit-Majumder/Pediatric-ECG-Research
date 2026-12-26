@@ -90,7 +90,7 @@ def main():
     print("Setting up Week 4 PyTorch Model with Real Data...")
     
     # Path to the dataset (relative to the script execution point)
-    data_dir = "Child_ECG/Child_ecg/"
+    data_dir = "ECG-Dataset/Child_ecg/"
     
     # Example hyperparameters
     batch_size = 16

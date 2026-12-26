@@ -6,7 +6,7 @@ from dataset import PediatricECGMultiWindowDataset
 def test_extraction():
     current_dir = os.path.dirname(os.path.abspath(__file__))
     project_root = os.path.dirname(os.path.dirname(current_dir))
-    data_dir = os.path.join(project_root, "Child_ECG", "Child_ecg")
+    data_dir = os.path.join(project_root, "ECG-Dataset", "Child_ecg")
     
     # We'll just grab a few records from the directory
     records = glob.glob(os.path.join(data_dir, '**/*.hea'), recursive=True)

@@ -68,7 +68,7 @@ def main():
     
     current_dir = os.path.dirname(os.path.abspath(__file__))
     project_root = os.path.dirname(os.path.dirname(current_dir))
-    data_dir = os.path.join(project_root, "Child_ECG", "Child_ecg")
+    data_dir = os.path.join(project_root, "ECG-Dataset", "Child_ecg")
     
     phase2_dir = os.path.join(current_dir, "Phase2")
     checkpoint_dir = os.path.join(phase2_dir, "checkpoints")

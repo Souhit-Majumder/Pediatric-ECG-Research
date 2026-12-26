@@ -98,7 +98,7 @@ def main():
     print("Initializing Multi-Scale QRS Attribution Analysis...")
     current_dir = os.path.dirname(os.path.abspath(__file__))
     project_root = os.path.abspath(os.path.join(current_dir, "../../../"))
-    data_dir = os.path.join(project_root, "Child_ECG", "Child_ecg")
+    data_dir = os.path.join(project_root, "ECG-Dataset", "Child_ecg")
     
     # We evaluate on the SAME 40 cases as the baseline model for an exact comparison
     meta_csv = os.path.join(project_root, "NoteBooks/Week7/Phase4/results/case_metadata.csv")

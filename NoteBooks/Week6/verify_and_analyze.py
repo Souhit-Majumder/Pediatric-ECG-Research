@@ -44,7 +44,7 @@ def patient_level_split(data_dir, train_ratio=0.7, val_ratio=0.15, test_ratio=0.
 def main():
     current_dir = os.path.dirname(os.path.abspath(__file__))
     project_root = os.path.dirname(os.path.dirname(current_dir))
-    data_dir = os.path.join(project_root, "Child_ECG", "Child_ecg")
+    data_dir = os.path.join(project_root, "ECG-Dataset", "Child_ecg")
     
     print("="*60)
     print("1. DATA SPLIT VERIFICATION")

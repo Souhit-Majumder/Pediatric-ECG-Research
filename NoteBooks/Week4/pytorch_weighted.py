@@ -68,7 +68,7 @@ class PediatricECGDataset(Dataset):
 
 def main():
     print("Setting up Week 4 Class-Weighted Model...")
-    data_dir = "Child_ECG/Child_ecg/"
+    data_dir = "ECG-Dataset/Child_ecg/"
     batch_size = 16
     sequence_length = 5000
     num_epochs = 3

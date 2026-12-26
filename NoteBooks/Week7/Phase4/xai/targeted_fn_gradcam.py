@@ -26,7 +26,7 @@ def main():
     print("Initializing Targeted FN Grad-CAM generation...")
     current_dir = os.path.dirname(os.path.abspath(__file__))
     project_root = os.path.abspath(os.path.join(current_dir, "../../../.."))
-    data_dir = os.path.join(project_root, "Child_ECG", "Child_ecg")
+    data_dir = os.path.join(project_root, "ECG-Dataset", "Child_ecg")
     
     fn_csv_path = os.path.join(current_dir, "../results/failure_analysis.csv")
     if not os.path.exists(fn_csv_path):

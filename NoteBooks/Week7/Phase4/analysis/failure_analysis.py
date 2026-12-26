@@ -53,7 +53,7 @@ def main():
     print("Initializing Failure Analysis...")
     current_dir = os.path.dirname(os.path.abspath(__file__))
     project_root = os.path.abspath(os.path.join(current_dir, "../../../.."))
-    data_dir = os.path.join(project_root, "Child_ECG", "Child_ecg")
+    data_dir = os.path.join(project_root, "ECG-Dataset", "Child_ecg")
     
     test_recs = patient_level_split(data_dir)
     print(f"Loaded {len(test_recs)} test records.")
@@ -66,7 +66,7 @@ def main():
     model.eval()
     
     # Load Attributes Dictionary
-    attr_path = os.path.join(project_root, "Data", "AttributesDictionary.csv")
+    attr_path = os.path.join(project_root, "ECG-Dataset", "AttributesDictionary.csv")
     attr_df = pd.read_csv(attr_path)
     attr_df['ECG_ID'] = attr_df['ECG_ID'].astype(str)
     
